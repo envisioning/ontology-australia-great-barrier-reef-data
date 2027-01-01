@@ -1733,7 +1733,7 @@
       "canonical_title": "Maritime Domain Awareness",
       "canonical_summary": "Multi-sensor satellite, radar, AIS, and uncrewed-vessel intelligence tracking maritime security, dark ships, and subsea cables.",
       "collection_label": "Software",
-      "metric1": 7,
+      "metric1": 8,
       "adjacent_neighbors": [
         {
           "tech_id": "tech:underwater-detection-systems-f6689387-bfb7-4fb4-86a3-2fdf32ae19b6",
@@ -3695,6 +3695,8 @@
         "caption": "Real-time data keeps the replica current, and physics models with machine learning predict what a failure or a fix would do."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Adoption, Fiction, Dependencies.",
         "The twin takes in readings from grid control systems, smart meters and weather sensors, along with records of the equipment. Physics-based models calculate how power flows, how equipment heats and how generators respond. Machine learning finds patterns in the data and predicts the states the system is heading toward.",
         "Grid operators use the replica to rehearse the loss of a line or generator without putting equipment or service at risk. It also helps them judge proposed investments, check new control methods and schedule maintenance according to the actual wear on equipment."
       ],
@@ -3773,309 +3775,121 @@
         }
       ]
     },
-    "tech:ai-biodiversity-monitoring-1b7685fa-8a46-4998-866a-9a869c31f87a": {
-      "level": 7,
-      "explainer": "ai-biodiversity-monitoring",
-      "explainer_text": {
-        "headline": "Machine learning reads field data to identify species and spot threats, beyond the reach of manual surveys.",
-        "caption": "Sound, camera, satellite and eDNA data from remote areas can raise early alerts for illegal logging, poaching or deforestation."
-      },
-      "description": [
-        "The monitoring network gathers data from acoustic sensors, camera traps, satellite imagery and eDNA samples, which hold genetic traces left by organisms. Machine learning models recognize animals in images and classify recorded sounds, including specific calls or distress signals. The same analysis picks out threats, such as the noise of a chainsaw, and can send an alert to rangers.",
-        "It is meant to watch large or remote areas continuously, where traditional surveys send specialists to cover small areas at infrequent intervals. Early warnings of illegal logging, poaching or deforestation give authorities a chance to step in before the damage grows."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1994-12-21",
-          "event": "Ontario Hydro's patent application EP0629996A2 was published. It describes a system that records wildlife sounds and uses neural networks to identify species, to monitor large areas with little labour. It reports no test results.",
-          "confidence": "high",
-          "source": {
-            "url": "https://patents.google.com/patent/EP0629996A2/en",
-            "title": "EP0629996A2 - Automated intelligent monitoring system"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1997-12",
-          "event": "Kogan and Margoliash (Univ. of Chicago) compared dynamic time warping and hidden Markov models for automatic recognition of bird song units in continuous recordings of zebra finches and indigo buntings.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://auditory.org/asamtgs/asa97snd/4pABa/4pABa4.html",
-            "title": "Automated recognition of bird song elements from continuous recordings (ASA 134th Meeting)"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2004-07-30",
-          "event": "Wildlife Acoustics filed a patent reporting a built prototype that identifies bird species from vocalizations, with 101 vocalizations from 60 species and 1,389 of 1,415 phrases classified correctly (tested on training data).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://patents.google.com/patent/US7454334B2/en",
-            "title": "US7454334B2 - Method and apparatus for automatically identifying animal species from their vocalizations"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2017-03-16",
-          "event": "Norouzzadeh et al. showed deep CNNs identify, count and describe animals in 3.2 million real Snapshot Serengeti camera-trap images (48 species) at over 93.8% accuracy.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://arxiv.org/abs/1703.05830",
-            "title": "Automatically identifying, counting, and describing wild animals in camera-trap images with deep learning"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2017-07",
-          "event": "Singita Grumeti Fund began operating a TrailGuard AI camera with image recognition at Grumeti Game Reserve, one unit in July 2017, then six more.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://news.mongabay.com/2018/06/this-tiny-camera-aims-to-catch-poachers-before-they-kill/",
-            "title": "This tiny camera aims to catch poachers before they kill"
-          }
-        }
-      ]
-    },
-    "tech:autonomous-ground-combat-and-patrol-vehicles-d15e6833-6f2c-41bd-8b64-9db250c2848a": {
-      "level": 7,
-      "explainer": "autonomous-ground-combat-and-patrol-vehicles",
-      "explainer_text": {
-        "headline": "The vehicle reads the terrain and steers itself, so a patrol can go ahead without a soldier on board.",
-        "caption": "This reduces soldier exposure in high-risk areas, and Israel's Guardium has been operational along the Gaza border since 2008."
-      },
-      "description": [
-        "An all-terrain chassis carries laser ranging and thermal cameras that read the ground ahead. Onboard software uses these readings to steer the vehicle, including where satellite navigation is unavailable. Interchangeable mission modules equip it for tasks such as reconnaissance, casualty evacuation, mine breaching or remote weapons support.",
-        "The job is to go into dangerous places, such as a minefield or an exposed patrol route, in a soldier's place. Its limits are cluttered terrain, which makes self-driving harder, and jamming, which can disrupt communication with human operators."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1950-05",
-          "event": "W. Grey Walter reported mechanical tortoises with two sensory organs and two electronic nerve cells that behaved autonomously. The article describes the principle of a self-steering machine, not a defense vehicle.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.scientificamerican.com/article/an-imitation-of-life/",
-            "title": "An Imitation of Life"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1964-04",
-          "event": "SRI proposed research on 'Intelligent Automata', later titled 'Intelligent Automata to Reconnaissance', which applied a mobile robot to military reconnaissance. The robot, Shakey, did not yet exist.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Shakey_the_robot",
-            "title": "Shakey the robot"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1969",
-          "event": "SRI reported an experimental facility in which a computer controlled a wheeled vehicle with a TV camera and other sensors, processing sensor data and planning motor actions to carry out tasks.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://ijcai.org/proceedings/1969/44",
-            "title": "A Mobile Automaton: An Application of Artificial Intelligence Techniques"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2004-12-07",
-          "event": "IAI's Lahav unit had developed and trialled the Guardium perimeter-patrol robot on a modified Tomcar chassis (80 km/h, 8 to 12 hours, 300 kg payload).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.flightglobal.com/ground-vehicle-studies-roll-on/58013.article",
-            "title": "Ground vehicle studies roll on"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2008-04-28",
-          "event": "The Guardium unmanned vehicle was shown working as a full prototype: it follows preprogrammed routes, drives through cities and scans the border with cameras. The IDF said it had not yet entered operational service.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.nbcnews.com/news/amp/wbna24356078",
-            "title": "Israeli military enlists robotic soldier"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2008-10",
-          "event": "The IDF received the first trial Guardium UGV system and ran it in test and evaluation. The vehicle had taken part in security missions along Israel's borders, with a first operational unit planned for that year.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.australiandefence.com.au/56949320-F807-11DD-8DFE0050568C22C9",
-            "title": "News Review: UGVs on the move in Israel | ADM Oct 08"
-          }
-        }
-      ]
-    },
-    "tech:disease-detection-ai-e6de6af5-c002-426c-9cd9-cfdef115192a": {
-      "level": 6,
-      "explainer": "disease-detection-ai",
-      "explainer_text": {
-        "headline": "A camera can pick up stress inside a leaf, often before any symptom is visible.",
-        "caption": "A neural network on a phone or field device can flag it offline, with accuracy that depends on local training data."
-      },
-      "description": [
-        "Smartphones, field cameras and drones supply images of plants. A neural network trained on labeled examples of healthy and affected crops classifies what it sees. Near-infrared and thermal readings can reveal stress, such as changes in leaf temperature, that the eye misses. The model can run offline on a phone or field device.",
-        "Farmers can get a diagnosis in the field without waiting for an agronomist or a laboratory test. Accuracy depends on training data that matches the local conditions, crop varieties and disease strains."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1956",
-          "event": "Colwell showed in Hilgardia that photo interpreters can detect cereal disease infection centres (wheat and oat rusts) on aerial photographs early enough for control, and estimate severity from large-scale colour photographs. This is the principle that crop disease can be read from images.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://econpapers.repec.org/RePEc:ags:hilgar:381798",
-            "title": "Determining the prevalence of certain cereal crop diseases by means of aerial photography"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "2010-07-27",
-          "event": "The Institute of Vegetables and Flowers filed a patent for a machine-vision method and system for real-time diagnosis of vegetable leaf diseases in fields and greenhouses.",
-          "confidence": "low",
-          "source": {
-            "url": "https://patents.google.com/patent/CN102334422A/en",
-            "title": "CN102334422A - Machine vision based real-time diagnosis method and system of vegetable leaf diseases"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2016-04-11",
-          "event": "Mohanty, Hughes and Salathé trained a deep CNN on 54,306 PlantVillage leaf images and classified 14 crops and 26 diseases at 99.35% on held-out data (lab-condition images).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://arxiv.org/abs/1604.03169",
-            "title": "Using Deep Learning for Image-Based Plant Disease Detection"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2017",
-          "event": "Johannes et al. (Tecnalia, BASF) reported a mobile-capture image diagnosis algorithm for septoria, rust and tan spot of wheat, tested with 7 mobile devices on more than 3500 images from pilot sites in Spain and Germany.",
-          "confidence": "low",
-          "source": {
-            "url": "https://agris.fao.org/search/en/records/65df8f607c7033e84bee1ebd",
-            "title": "Automatic plant disease diagnosis using mobile capture devices, applied on a wheat use case"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2018-05-04",
-          "event": "Cassava disease CNN deployed in a mobile app and tested on images and video of 720 diseased leaflets in a field in Tanzania.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://arxiv.org/abs/1805.08692",
-            "title": "Assessing a mobile-based deep learning model for plant disease surveillance"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2020-12-18",
-          "event": "Mrisho et al. evaluated the offline PlantVillage Nuru object-detection app in the field in Tanzania (Mkuranga) and Kenya (Busia) against researchers, extension officers and farmers; Nuru diagnosed cassava CMD and CBSD at 65%, above extension agents (40-58%) and farmers (18-31%).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7775399",
-            "title": "Accuracy of a Smartphone-Based Object Detection Model, PlantVillage Nuru, in Identifying the Foliar Symptoms of the Viral Diseases of Cassava–CMD and CBSD"
-          }
-        }
-      ]
-    },
-    "tech:autonomous-drones-db9f259a-c074-4c5b-86c6-c3076adf410e": {
+    "tech:autonomous-marine-vessels-c3aeecec-6bcf-471f-99d2-591450771034": {
       "level": 8,
-      "explainer": "autonomous-drones",
+      "explainer": "autonomous-cargo-vessels",
       "explainer_text": {
-        "headline": "Onboard AI turns sensor data into flight decisions, so no pilot has to steer.",
-        "caption": "The drone can avoid obstacles on the way to an inspection or delivery, though battery life, payload and regulation still limit wider use."
+        "headline": "On an unmanned cargo ship, software spots a collision risk and changes course.",
+        "caption": "Singapore is testing autonomous and remotely operated vessels in its strait, a route used by over 1,000 vessels daily."
       },
       "description": [
-        "An autonomous drone reads cameras, lidar or radar and motion sensors to work out where it is and what lies around it. Onboard software turns those readings into flight decisions, changing the route when an obstacle appears. Some can do this where satellite positioning and radio links are unavailable.",
-        "Delivering parcels and medical supplies, inspecting power lines and bridges and surveying crops are typical jobs, done without a pilot at the controls. Flight depends on stored energy, so each drone trades payload against range and time in the air."
+        "It works in real use, but use is still limited to pilots: 4 ships.",
+        "No record yet: Barriers, Fiction, Dependencies.",
+        "The ship's navigation software processes onboard sensor data in real time to plan the route, avoid collisions and respond to weather. Staff at a shore control center supervise the voyage over satellite links and intervene when the onboard systems need help.",
+        "The aim is to move cargo with fewer people aboard, or none, whether on short coastal routes or across open ocean."
       ],
       "history": [
         {
-          "level": 1,
-          "reached_on": "1900-06",
-          "event": "Nikola Tesla wrote in Century Magazine that an automaton could be built with its \"own mind\", acting independently of any operator. It states the principle of a self-directing machine, without a worked-out drone application.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://teslauniverse.com/nikola-tesla/articles/problem-increasing-human-energy",
-            "title": "The Problem of Increasing Human Energy"
-          }
-        },
-        {
           "level": 2,
-          "reached_on": "1916-12-22",
-          "event": "Lawrence Sperry filed a patent for an \"Aerial Torpedo\": an aeroplane or airship with all controls made automatic, using gyroscopic steering, stabilisation and height control to reach a set point without a pilot (US 1,418,605).",
+          "reached_on": "2012-09",
+          "event": "The EU-funded MUNIN project began on 2012-09-01 under Fraunhofer CML. It formulated a concept for an unmanned merchant ship with onboard autonomous operation and a shore control centre.",
           "confidence": "medium",
           "source": {
-            "url": "https://patents.google.com/patent/US1418605",
-            "title": "US1418605A - Aerial Torpedo"
+            "url": "https://cordis.europa.eu/project/id/314286/reporting",
+            "title": "Final Report Summary - MUNIN (Maritime Unmanned Navigation through Intelligence in Networks)"
           }
         },
         {
           "level": 3,
-          "reached_on": "1991-09",
-          "event": "Carnegie Mellon's autonomous helicopter project began its attitude-control experiments on a model helicopter mounted on a swiveling arm. The attitude-control testbed measured ground-truth angles.",
-          "confidence": "low",
+          "reached_on": "2014-09",
+          "event": "MUNIN partners from four countries ran the first simulator trials of the unmanned-ship control concepts at the Maritime Simulation Centre Warnemünde. Scenarios covered machinery fault handling and collision detection and avoidance from a shore control centre.",
+          "confidence": "medium",
           "source": {
-            "url": "https://www.cs.cmu.edu/afs/cs/project/chopper/www/history.html",
-            "title": "Project History (CMU autonomous helicopter)"
+            "url": "https://idw-online.de/en/news604421",
+            "title": "Internationale Forschung in Warnemünde zur Steuerung unbemannter Schiffe"
           }
         },
         {
           "level": 4,
-          "reached_on": "1994-09",
-          "event": "Carnegie Mellon's first autonomous platform, a tethered indoor testbed, tested the helicopter's vision, control, sensor, power and radio systems together as a step towards autonomous operation.",
-          "confidence": "high",
+          "reached_on": "2015-08",
+          "event": "MUNIN finished prototypes of an advanced sensor module, an autonomous navigation system, an autonomous engine control system and a shore control centre, and validated them together mainly in simulators.",
+          "confidence": "medium",
           "source": {
-            "url": "https://www.cs.cmu.edu/afs/cs/project/chopper/www/history.html",
-            "title": "Project History"
+            "url": "https://cordis.europa.eu/project/id/314286/reporting",
+            "title": "Final Report Summary - MUNIN (Maritime Unmanned Navigation through Intelligence in Networks)"
           }
         },
         {
           "level": 5,
-          "reached_on": "1996-08",
-          "event": "Carnegie Mellon's Autonomous Helicopter #2 demonstrated autonomous takeoff, landing and smooth trajectory following, tested in 40-45 mph wind gusts.",
+          "reached_on": "2018-11-28",
+          "event": "Wärtsilä ran a full automated dock-to-dock trial on the Norled ferry Folgefonn, in front of the Norwegian Maritime Authority, with the ferry sailing between three ports without human intervention.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.cs.cmu.edu/afs/cs/project/chopper/www/history.html",
-            "title": "Project History (CMU autonomous helicopter)"
+            "url": "https://www.wartsila.com/media/news/28-11-2018-wartsila-achieves-notable-advances-in-automated-shipping-with-latest-successful-tests-2332144",
+            "title": "Wärtsilä achieves notable advances in automated shipping with latest successful tests"
           }
         },
         {
           "level": 6,
-          "reached_on": "1998-02-28",
-          "event": "Northrop Grumman/DARPA Global Hawk UAV made its first flight at Edwards AFB. The whole mission, including take-off and landing, was flown autonomously from a mission plan.",
-          "confidence": "high",
+          "reached_on": "2019-09",
+          "event": "NYK ran its Sherpa System for Real ship on the car carrier Iris Leader (China to Japan, 2019-09-14 to 20). The system detected another vessel, avoided it and returned to route, with crew aboard.",
+          "confidence": "medium",
           "source": {
-            "url": "https://irp.fas.org/news/1998/03/98030302_wpo.html",
-            "title": "USIS Washington: Global Hawk first flight (DoD release, 3 March 1998)"
+            "url": "https://www.freightwaves.com/news/nyk-successfully-trials-wholly-autonomous-ocean-going-car-carrier",
+            "title": "NYK successfully trials wholly autonomous ocean-going car carrier"
           }
         },
         {
           "level": 7,
-          "reached_on": "2000-04",
-          "event": "A Yamaha RMAX unmanned helicopter flew a pre-programmed GPS path beyond visual range over the erupting Mt. Usu and sent live video to the observation headquarters, at the request of the Ministry of Construction.",
+          "reached_on": "2021-05",
+          "event": "Pola Rise specialists ran the general cargo ship Pola Anfisa in remote-control and autonomous modes for about an hour in the Sea of Azov, then returned control to the ship. It was part of the MARINET a-Navigation trial on commercial vessels.",
           "confidence": "medium",
           "source": {
-            "url": "https://global.yamaha-motor.com/design_technology/technology/electronic/009/",
-            "title": "An Unmanned Helicopter that Helped Unravel the Mystery of Continent Formation (Mt. Usu)"
+            "url": "https://www.comnews.ru/digital-economy/content/214431/2021-05-11/2021-w19/sitronics-kt-prodemonstrirovala-avtonomnoe-sudovozhdenie-realnykh-usloviyakh",
+            "title": "Sitronics KT продемонстрировала автономное судовождение в реальных условиях"
           }
         },
         {
           "level": 8,
-          "reached_on": "2003-04",
-          "event": "Yamaha commercialized its GPS-equipped autonomous unmanned helicopter as the RMAX Type G (UAV).",
+          "reached_on": "2026-01-26",
+          "event": "The containership Genbu received ClassNK certification for autonomous operation (2026-01-26) and MLIT certification of its crewless navigation system (2026-01-28). It began regular Kobe–Yokohama–Tokyo service on 2026-01-30 with Level 4-equivalent autonomous navigation.",
           "confidence": "medium",
           "source": {
-            "url": "https://global.yamaha-motor.com/stories/history/stories/0044.html",
-            "title": "Yamaha history story: RMAX unmanned helicopter"
+            "url": "https://tnfsa.nippon-foundation.or.jp/news/13268558",
+            "title": "Genbu begins regular service with Level 4-equivalent autonomous navigation"
           }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "Uncrewed, or AI-driven, shipments are emerging as a viable option to move goods and people on the water.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Ocean-Faring Drones",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-411"
+        },
+        {
+          "year": 2024,
+          "statement": "Ocean-faring drones, comprised of both unmanned surface vessels (USVs) or autonomous underwater vehicles (AUVs) are changing the nature of exploits across the seas.",
+          "verdict": null,
+          "about": {
+            "title": "Ocean-Faring Drones",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-426"
+        },
+        {
+          "year": 2025,
+          "statement": "Ocean-faring drones, including unmanned surface vessels (USVs) and autonomous underwater vehicles (AUVs), are transforming maritime industries.",
+          "verdict": null,
+          "about": {
+            "title": "Ocean-Faring Drones",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-416"
         }
       ]
     },
@@ -4087,6 +3901,8 @@
         "caption": "Detections can feed surface fleet command systems, so naval forces can coordinate a response in shallow coastal waters."
       },
       "description": [
+        "It is fully proven.",
+        "No record yet: Cost, Adoption, Fiction, Dependencies.",
         "Hydrophones on the seabed or suspended in the water pick up the sounds that vessels make. Autonomous vehicles patrol set zones and use side-scan or synthetic aperture sonar to map the seafloor and spot unusual objects. Signal processing filters out ocean noise, separates animals from machines and classifies possible threats.",
         "The network keeps continuous watch over ports, coastal approaches, cables and pipelines, where methods built for deep water often work poorly. Noise from marine life and shipping can cause false alarms."
       ],
@@ -4183,198 +3999,11 @@
         }
       ]
     },
-    "tech:maritime-domain-awareness-796ced63-67ca-47cf-a987-26423461bbc1": {
-      "level": 7,
-      "explainer": "maritime-domain-awareness",
-      "explainer_text": {
-        "headline": "A ship with its transponder off can still show up on satellite radar.",
-        "caption": "Comparing radar contacts with AIS broadcasts picks out the silent vessel, so agencies can send assets to it instead of relying on broad patrols."
-      },
-      "description": [
-        "A maritime awareness system takes in satellite radar and images, coastal radar and the identity and position that ships broadcast by transponder. Machine learning merges these streams and flags unusual behavior. A radar contact with no matching broadcast points to a vessel that has switched its transponder off.",
-        "The aim is to direct patrols toward illegal fishing, smuggling or threats to undersea cables, instead of sweeping broad areas. A satellite sees a place only while passing over it, so ships can move unseen between passes."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1981-12",
-          "event": "C.L. Bowman and M.S. Murphy of Verac described an architecture for a data fusion system for multisensor, multitarget ocean surveillance.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://search.isc.ac/inventory/49/3043690.htm",
-            "title": "An architecture for fusion of multisensor ocean surveillance data"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1997-09",
-          "event": "A Naval Postgraduate School thesis tested a multisensor fusion algorithm on real Puget Sound Vessel Traffic Services data; it merged redundant observations of the same vessel.",
-          "confidence": "high",
-          "source": {
-            "url": "https://archive.org/details/DTIC_ADA333476",
-            "title": "A Computationally Efficient and Cost Effective Multisensor Data Fusion Algorithm for the United States Coast Guard Vessel Traffic Services System"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2003-10",
-          "event": "National Taiwan Ocean University presented a prototype vessel identification and monitoring system for maritime security that displays and fuses targets from several sources, including radar surveillance.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://search.isc.ac/inventory/49/2967410.htm",
-            "title": "Vessel identification and monitoring systems for maritime security"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2005-02",
-          "event": "The US Coast Guard tested the Hawkeye command and control platform, which fuses shore-based and at-sea sensor data, at four ports: Charleston, Miami, Newport News and San Diego.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://route-fifty.com/digital-government/2005/02/it-systems-paint-detailed-picture-of-us-waterways/305353",
-            "title": "IT systems paint detailed picture of U.S. waterways"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2005",
-          "event": "Raytheon's Project Athena maritime domain awareness system ran a 45-day field demonstration for maritime border security on Lake Ontario near Buffalo, New York.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.militaryaerospace.com/home/article/16713186/dod-uses-raytheon-maritime-surveillance-system-to-fight-drug-dealers",
-            "title": "DoD uses Raytheon maritime surveillance system to fight drug dealers"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2006-06",
-          "event": "Hampton Roads Joint Harbor Operations Center, run jointly by the US Coast Guard and US Navy, tested BAE Systems SeeCoast, which fuses radar tracks, video and AIS.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://route-fifty.com/digital-government/2006/06/dhs-special-report-coast-guard-fine-tunes-its-harbor-watch/289588",
-            "title": "DHS Special Report | Coast Guard Fine-Tunes Its Harbor Watch"
-          }
-        }
-      ]
-    },
-    "tech:agricultural-drone-spraying-and-sensing-422e445f-758a-48f0-a3c0-ea38e8f6480c": {
-      "level": 8,
-      "description": [
-        "A spraying drone carries a tank and nozzles below one or more rotors, and treats a whole field or only patches of weeds. A sensing drone carries cameras, some of which record bands of light beyond normal color. Software turns these images into maps of weeds, crop disease or expected yield, which can guide where to spray.",
-        "The aircraft treat and inspect crops from the air without a pilot on board, and spraying only the weed patches can save herbicide. Payload limits tank size, so a large field takes many flights. Rotor airflow, flight height, speed and wind can also carry spray off target."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1983-04",
-          "event": "The Agriculture, Forestry and Fishery Aviation Association commissioned Yamaha to develop a remote-control aerial spraying system (RCASS) vehicle, formulating the application of unmanned aircraft spraying crops.",
-          "confidence": "low",
-          "source": {
-            "url": "https://global.yamaha-motor.com/stories/history/stories/0028.html",
-            "title": "Yamaha Motor history: the R-50 unmanned helicopter"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1986-06",
-          "event": "Yamaha completed the first prototype of a single-rotor unmanned helicopter for aerial agrichemical spraying (later the R-50), developed for the Japanese agricultural aviation association's remote-control aerial spraying system.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://global.yamaha-motor.com/stories/history/stories/0028.html",
-            "title": "Yamaha Motor history: the R-50 unmanned helicopter"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "1987",
-          "event": "At a demonstration flight sponsored by Japan's agricultural aviation association, the Yamaha R-50 unmanned helicopter sprayed crop chemical while carrying a 15 kg payload, meeting its initial objective.",
-          "confidence": "medium",
-          "source": {
-            "url": "http://global.yamaha-motor.com/stories/history/stories/0028.html",
-            "title": "Our Stories 28: Development of the R-50 Industrial-Use Unmanned Helicopters"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2013-04",
-          "event": "Queensland Department of Natural Resources and Mines ran a two-month trial of drone (unmanned helicopter) weed control on two properties, with PBE Services as the appointed operator supplying the commercial pilot.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.itnews.com.au/news/queensland-deploys-drones-to-kill-weeds-363484",
-            "title": "Queensland deploys drones to kill weeds"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2013-09",
-          "event": "Yamaha Motor Australia leased RMAX unmanned helicopters to trained, CASA-qualified franchisees for commercial chemical spraying, mainly weeds at hard-to-reach sites. Its sales manager said four units had been in commercial operation for about two years.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.suasnews.com/2013/09/unmanned-aircraft-create-show-buzz/",
-            "title": "Unmanned aircraft create show buzz"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2014,
-          "statement": "Relatively cheap drones with advanced sensors and imaging capabilities are giving farmers new ways to increase yields and reduce crop damage.",
-          "verdict": null,
-          "about": {
-            "title": "Agricultural Drones",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2014-001"
-        }
-      ]
-    },
-    "tech:multi-scale-climate-simulation-engines-dd049e2a-5d01-4475-8c7c-e98ae0f5f6ae": {
-      "level": 6,
-      "explainer": "multi-scale-climate-simulation-engines",
-      "explainer_text": {
-        "headline": "AI downscalers turn coarse global physics into detail down to city blocks.",
-        "caption": "Infrastructure owners, insurers and governments can stress-test assets against events such as storm surge."
-      },
-      "description": [
-        "A multi-scale climate engine starts with a traditional Earth system model, which simulates global circulation on a coarse grid. It takes in diverse observations to keep the simulation tied to real conditions. AI downscalers then translate the coarse results into local detail finer than a kilometer. Machine learning stand-ins for parts of the physics, running on graphics processors, make many scenarios practical to compute.",
-        "The engine is for testing how buildings, grids, ports or crops would fare under different emissions scenarios, including several hazards striking together. Its AI components only approximate the physics they stand in for, so their output has to be validated."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1984-10",
-          "event": "Kim, Gates and colleagues reported that local and mesoscale temperature and precipitation at Oregon stations relate statistically to large-scale values, the principle behind downscaling global climate output to local scales.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://api.openalex.org/works/W2092610385",
-            "title": "The Statistical Problem of Climate Inversion: Determination of the Relationship between Local and Large-Scale Climate"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1999-03",
-          "event": "ECMWF scientists tested NeuroFlux, a neural-network longwave radiation scheme, inside the ECMWF atmospheric model, in climate simulations and ten-day forecasts. Journal paper 1998; only the 1999 memo was opened.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.ecmwf.int/en/elibrary/73993-use-neural-network-based-longwave-radiative-transfer-scheme-ecmwfatmospheric",
-            "title": "Use of a neural network-based longwave radiative transfer scheme in the ECMWF atmospheric model"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2024-06-10",
-          "event": "Destination Earth ended its implementation phase with a launch event at LUMI. The Climate DT had produced prototype multi-decadal 5 km climate projections, and the Extremes DT had run regularly since December 2023.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.ecmwf.int/node/29081",
-            "title": "Destination Earth Phase II launch at LUMI"
-          }
-        }
-      ]
-    },
     "tech:earth-observation-satellites-935f6f34-cfba-42e0-89a1-2d6e47dd40ed": {
       "level": 9,
       "description": [
+        "It is fully proven, but commercial use is at an early stage.",
+        "No record yet: Cost, Fiction.",
         "Instruments on the satellite record radiation coming from the ground, sea or air. Passive sensors pick up reflected sunlight or emitted heat, while active sensors such as radar send a signal and measure its echo. Radio links carry the data to ground stations, where software turns them into images and maps.",
         "The images support weather and climate work, farming, and the tracking of forests, water, land cover and geology. No sensor can maximize fine detail, wide coverage and the number of spectral bands, or slices of light, all at once. Optical instruments also depend on light and clear skies."
       ],
@@ -4461,6 +4090,534 @@
         }
       ]
     },
+    "tech:camera-guided-spot-spraying-510a4bb2-839e-4cfa-a21e-5e8da4d9a373": {
+      "level": 9,
+      "description": [
+        "It is fully proven.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
+        "Sensors or cameras along the spray boom watch the ground ahead of the nozzles and switch on only those above a detected weed. Some systems sense light from chlorophyll to find living plants on bare soil or stubble. Others use artificial intelligence to tell weeds from crops.",
+        "Spot spraying saves herbicide compared with spraying a whole field, and the saving shrinks as weeds grow denser. Sensors that only detect green cannot separate a weed from a crop, and camera models can miss weeds."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "1976-06",
+          "event": "Hooper, Harries and Ambler published a photoelectric sensor that tells plant material from soil by the ratio of visible to near-infrared reflected light.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://doi.org/10.1016/0021-8634(76)90069-X",
+            "title": null
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1983-07",
+          "event": "Haggar, Stent and Isaac reported a prototype hand-held patch sprayer, triggered by red and near-infrared reflectance, and field-tested it on patches of grass.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://doi.org/10.1016/0021-8634(83)90066-5",
+            "title": null
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "1992",
+          "event": "Hayes Spraying, an Australian spraying contractor, records running the first Australian weed detection sprayer, a Detectspray.",
+          "confidence": "low",
+          "source": {
+            "url": "https://hayesspraying.com.au/history/",
+            "title": "History - Hayes Spraying"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "1993-12-03",
+          "event": "The Detectspray weed-sensing sprayer was on sale through Concord Manufacturing of Fargo, with a listed base price of US$3,253 plus US$800 per nozzle as of this date.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://bac-lac.wayback.archive-it.org/web/20061207184900/http://www1.agric.gov.ab.ca/$department/deptdocs.nsf/all/eng7995",
+            "title": "Detectspray weed-sensing sprayer (Alberta Agriculture)"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2023-05-02",
+          "event": "WeedSmart reported that about 70% of grain businesses in Queensland and northern New South Wales own an optical spot sprayer or use a contractor who does, with several brands in use.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.weedsmart.org.au/content/expanded-options-for-spot-sprayers/",
+            "title": "Expanded options for spot sprayers"
+          }
+        }
+      ]
+    },
+    "tech:autonomous-threat-detection-7667681f-4aaa-4735-9e1d-28311880b31a": {
+      "level": 8,
+      "explainer": "autonomous-threat-detection",
+      "explainer_text": {
+        "headline": "AI learns what normal looks like, then links departures from it across domains.",
+        "caption": "Subtle correlations that human operators miss can surface before a threat escalates."
+      },
+      "description": [
+        "It works in real use.",
+        "No record yet: Cost, Rules, Adoption, Dependencies.",
+        "Threat detection models take in streams from radar, radio receivers, network traffic and behavioral records. Deep learning establishes what normal activity looks like and flags departures that suggest hostile intent. Processors near the sensors analyze data in real time, and a central fusion engine links findings from different domains.",
+        "The system keeps constant watch for defense and for the protection of critical infrastructure. By correlating cyber, electronic and physical signals, it can reveal subtle connections that human operators monitoring each source would miss."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1980",
+          "event": "James P. Anderson's report 'Computer Security Threat Monitoring and Surveillance' formulated the application: use audit records to identify computer misuse, with a threat taxonomy and changes to audit subsystems.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.pearsonhighered.com/assets/samplechapter/0/1/3/0/0130259608.pdf",
+            "title": "Sample chapter on the history of intrusion detection"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1985",
+          "event": "SRI built the first IDES prototype on a SUN/3 workstation as proof of concept; it showed that departures from normal user behavior can be detected in real time.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://csl.sri.com/programs/intrusion/history.html",
+            "title": "SRI intrusion detection research history"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1988-10",
+          "event": "SRI completed the Enhanced IDES prototype, a real-time intrusion-detection expert system with more users, event types and detection measures, combining behavior profiles and rules.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://csl.sri.com/programs/intrusion/history.html",
+            "title": "SRI intrusion detection research history"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "1998",
+          "event": "In the DARPA evaluation, research intrusion detection systems were inserted into the Air Force Research Laboratory network test bed to identify attack sessions in real time during normal activity.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.ll.mit.edu/r-d/datasets/1998-darpa-intrusion-detection-evaluation-dataset",
+            "title": "1998 DARPA Intrusion Detection Evaluation Dataset"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2015",
+          "event": "The Dstl-funded SAPIENT system of autonomous sensors and a fusion module was demonstrated in realistic base protection scenarios with live sensors and targets, assessing threats without human control.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.gov.uk/government/news/plug-and-play-autonomous-sensors",
+            "title": "Plug and play autonomous sensors"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2018-03",
+          "event": "Anduril ran Lattice AI sensor towers in a pilot with DHS and a local Border Patrol office; the AI detected people and sent real-time alerts to CBP agents. The Texas test ran from March 2018, with a San Diego pilot in early 2018.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://techcrunch.com/2018/06/11/anduril-lattice-sentry-palmer-luckey",
+            "title": "Palmer Luckey's defense company Anduril is already leading to arrests at the southern border"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2020-09",
+          "event": "US Customs and Border Protection paid Anduril $36 million for AI-powered autonomous surveillance towers that detect people crossing the border and alert agents.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://techcrunch.com/2020/09/10/anduril-cbp-ghost-2020/",
+            "title": "Anduril wins CBP contract for autonomous surveillance towers"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2025,
+          "statement": "As aerial threats grow more diverse and sophisticated, AI has emerged as the backbone of modern military defense systems.",
+          "verdict": null,
+          "about": {
+            "title": "AI as a Shield",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-048"
+        }
+      ]
+    },
+    "tech:maritime-domain-awareness-796ced63-67ca-47cf-a987-26423461bbc1": {
+      "level": 8,
+      "explainer": "maritime-domain-awareness",
+      "explainer_text": {
+        "headline": "A ship with its transponder off can still show up on satellite radar.",
+        "caption": "Comparing radar contacts with AIS broadcasts picks out the silent vessel, so agencies can send assets to it instead of relying on broad patrols."
+      },
+      "description": [
+        "It works in real use.",
+        "No record yet: Cost, Adoption, Fiction, Dependencies.",
+        "A maritime awareness system takes in satellite radar and images, coastal radar and the identity and position that ships broadcast by transponder. Machine learning merges these streams and flags unusual behavior. A radar contact with no matching broadcast points to a vessel that has switched its transponder off.",
+        "The aim is to direct patrols toward illegal fishing, smuggling or threats to undersea cables, instead of sweeping broad areas. A satellite sees a place only while passing over it, so ships can move unseen between passes."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1981-12",
+          "event": "C.L. Bowman and M.S. Murphy of Verac described an architecture for a data fusion system for multisensor, multitarget ocean surveillance.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://search.isc.ac/inventory/49/3043690.htm",
+            "title": "An architecture for fusion of multisensor ocean surveillance data"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1997-09",
+          "event": "A Naval Postgraduate School thesis tested a multisensor fusion algorithm on real Puget Sound Vessel Traffic Services data; it merged redundant observations of the same vessel.",
+          "confidence": "high",
+          "source": {
+            "url": "https://archive.org/details/DTIC_ADA333476",
+            "title": "A Computationally Efficient and Cost Effective Multisensor Data Fusion Algorithm for the United States Coast Guard Vessel Traffic Services System"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2003-10",
+          "event": "National Taiwan Ocean University presented a prototype vessel identification and monitoring system for maritime security that displays and fuses targets from several sources, including radar surveillance.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://search.isc.ac/inventory/49/2967410.htm",
+            "title": "Vessel identification and monitoring systems for maritime security"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2005-02",
+          "event": "The US Coast Guard tested the Hawkeye command and control platform, which fuses shore-based and at-sea sensor data, at four ports: Charleston, Miami, Newport News and San Diego.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://route-fifty.com/digital-government/2005/02/it-systems-paint-detailed-picture-of-us-waterways/305353",
+            "title": "IT systems paint detailed picture of U.S. waterways"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2005",
+          "event": "Raytheon's Project Athena maritime domain awareness system ran a 45-day field demonstration for maritime border security on Lake Ontario near Buffalo, New York.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.militaryaerospace.com/home/article/16713186/dod-uses-raytheon-maritime-surveillance-system-to-fight-drug-dealers",
+            "title": "DoD uses Raytheon maritime surveillance system to fight drug dealers"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2006-06",
+          "event": "Hampton Roads Joint Harbor Operations Center, run jointly by the US Coast Guard and US Navy, tested BAE Systems SeeCoast, which fuses radar tracks, video and AIS.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://route-fifty.com/digital-government/2006/06/dhs-special-report-coast-guard-fine-tunes-its-harbor-watch/289588",
+            "title": "DHS Special Report | Coast Guard Fine-Tunes Its Harbor Watch"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2009-06-10",
+          "event": "The Maritime and Port Authority of Singapore awarded Kongsberg Norcontrol IT a contract for a maritime surveillance system covering the Singapore Strait and the approaches to Singapore Port.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.kongsberg.com/news/news-archive/2009/contract-for-coastal-and-port-surveillance-system-for-singapore/",
+            "title": "Contract for coastal and port surveillance system for Singapore"
+          }
+        }
+      ]
+    },
+    "tech:autonomous-drones-db9f259a-c074-4c5b-86c6-c3076adf410e": {
+      "level": 8,
+      "explainer": "autonomous-drones",
+      "explainer_text": {
+        "headline": "Onboard AI turns sensor data into flight decisions, so no pilot has to steer.",
+        "caption": "The drone can avoid obstacles on the way to an inspection or delivery, though battery life, payload and regulation still limit wider use."
+      },
+      "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "An autonomous drone reads cameras, lidar or radar and motion sensors to work out where it is and what lies around it. Onboard software turns those readings into flight decisions, changing the route when an obstacle appears. Some can do this where satellite positioning and radio links are unavailable.",
+        "Delivering parcels and medical supplies, inspecting power lines and bridges and surveying crops are typical jobs, done without a pilot at the controls. Flight depends on stored energy, so each drone trades payload against range and time in the air."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1900-06",
+          "event": "Nikola Tesla wrote in Century Magazine that an automaton could be built with its \"own mind\", acting independently of any operator. It states the principle of a self-directing machine, without a worked-out drone application.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://teslauniverse.com/nikola-tesla/articles/problem-increasing-human-energy",
+            "title": "The Problem of Increasing Human Energy"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1916-12-22",
+          "event": "Lawrence Sperry filed a patent for an \"Aerial Torpedo\": an aeroplane or airship with all controls made automatic, using gyroscopic steering, stabilisation and height control to reach a set point without a pilot (US 1,418,605).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US1418605",
+            "title": "US1418605A - Aerial Torpedo"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1991-09",
+          "event": "Carnegie Mellon's autonomous helicopter project began its attitude-control experiments on a model helicopter mounted on a swiveling arm. The attitude-control testbed measured ground-truth angles.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.cs.cmu.edu/afs/cs/project/chopper/www/history.html",
+            "title": "Project History (CMU autonomous helicopter)"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1994-09",
+          "event": "Carnegie Mellon's first autonomous platform, a tethered indoor testbed, tested the helicopter's vision, control, sensor, power and radio systems together as a step towards autonomous operation.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.cs.cmu.edu/afs/cs/project/chopper/www/history.html",
+            "title": "Project History"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "1996-08",
+          "event": "Carnegie Mellon's Autonomous Helicopter #2 demonstrated autonomous takeoff, landing and smooth trajectory following, tested in 40-45 mph wind gusts.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.cs.cmu.edu/afs/cs/project/chopper/www/history.html",
+            "title": "Project History (CMU autonomous helicopter)"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1998-02-28",
+          "event": "Northrop Grumman/DARPA Global Hawk UAV made its first flight at Edwards AFB. The whole mission, including take-off and landing, was flown autonomously from a mission plan.",
+          "confidence": "high",
+          "source": {
+            "url": "https://irp.fas.org/news/1998/03/98030302_wpo.html",
+            "title": "USIS Washington: Global Hawk first flight (DoD release, 3 March 1998)"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2000-04",
+          "event": "A Yamaha RMAX unmanned helicopter flew a pre-programmed GPS path beyond visual range over the erupting Mt. Usu and sent live video to the observation headquarters, at the request of the Ministry of Construction.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://global.yamaha-motor.com/design_technology/technology/electronic/009/",
+            "title": "An Unmanned Helicopter that Helped Unravel the Mystery of Continent Formation (Mt. Usu)"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2003-04",
+          "event": "Yamaha commercialized its GPS-equipped autonomous unmanned helicopter as the RMAX Type G (UAV).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://global.yamaha-motor.com/stories/history/stories/0044.html",
+            "title": "Yamaha history story: RMAX unmanned helicopter"
+          }
+        }
+      ]
+    },
+    "tech:field-iot-sensor-networks-f478dc1e-e62f-49cd-b024-4af277e9bbb6": {
+      "level": 9,
+      "explainer": "field-iot-sensor-networks",
+      "explainer_text": {
+        "headline": "Sensors across the farm report continuously, replacing occasional samples taken by hand.",
+        "caption": "Growers see how conditions differ across a field and can act on the patch that needs it, instead of relying on a few readings."
+      },
+      "description": [
+        "It is fully proven.",
+        "No record yet: Barriers, Adoption, Fiction, Dependencies.",
+        "Sensor nodes placed in fields and farm buildings take readings of local conditions and machinery. They send the data over long-range, low-power radio or cellular links, such as LoRaWAN or NB-IoT. Some nodes process readings themselves and raise an alert at once, without waiting for a central system.",
+        "Continuous readings replace occasional samples taken by hand. Growers can see how conditions differ across a field and treat only the patch that needs it. Monitoring machinery also helps them service equipment before it fails."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1980-12-30",
+          "event": "Michael Hirsch (Energy Management Corporation) filed a patent for an irrigation control system. Soil sensor stations in each field measure soil moisture at several depths and report by radio to a central computer, together with weather-station data.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US4396149A/en",
+            "title": "US4396149A - Irrigation control system"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1999",
+          "event": "NASA JPL (Kevin Delin, Shannon Jackson) built a Sensor Web pod in the lab: radio transmitter and receiver, microcontroller, lithium battery and sensors, about 50 g and under $50 in parts. The pod was built to show that the Sensor Web concept works.",
+          "confidence": "high",
+          "source": {
+            "url": "https://mdpi.com/1424-8220/2/7/270/htm",
+            "title": "The Sensor Web: A Macro-Instrument for Coordinated Sensing (Sensors, 2002)"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2000-06",
+          "event": "JPL began testing wireless Sensor Web pods in a greenhouse at the Huntington Botanical Gardens. The pods measure temperature, humidity, soil moisture and light, and pass data between pods to the Internet.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.jpl.nasa.gov/news/back-to-the-garden-nasa-goes-from-plants-to-planets/",
+            "title": "Back to the Garden: NASA Goes from Plants to Planets"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2003-05",
+          "event": "Intel Research ran a TinyOS/TinyDB wireless sensor network that monitored grape micro-climates in a working Oregon vineyard (owner named in the report). It guided irrigation and frost decisions.",
+          "confidence": "low",
+          "source": {
+            "url": "https://hardware.slashdot.org/story/03/05/22/126259/wireless-wine-monitoring",
+            "title": "Wireless Wine Monitoring (Slashdot, linking a Globe and Mail report)"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2004-07",
+          "event": "Accenture trialled a wireless mesh sensor network at Pickberry Vineyards, Sonoma. Sensors measured soil moisture, leaf moisture and air temperature, and data went by cellular link to a server.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://we-make-money-not-art.com/wifi_in_the_vineyards/",
+            "title": "Wifi in the vineyards"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2008-04",
+          "event": "Crossbow Technology began shipping the eKo Pro Series, a solar-powered, self-configuring wireless mesh crop-monitoring system. The starter kit has a gateway, three nodes, six soil moisture and temperature sensors and a web application.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://newatlas.com/eko-pro-series-wireless-crop-monitoring/8764",
+            "title": "Good Thinking (eKo Pro Series announcement, 2008-02-12)"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2024",
+          "event": "Several suppliers sell wireless soil-moisture sensor systems. A University of Arizona Extension analysis compares nine products from several vendors and seven service providers, mostly over LoRaWAN or other wireless links.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.extension.arizona.edu/publication/guidance-soil-moisture-sensor-selection-market-analysis-and-decision-making-strategies",
+            "title": "Guidance for Soil Moisture Sensor Selection: Market Analysis and Decision-Making Strategies"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2003,
+          "statement": "Low-power wireless sensor networks are spearheading what the future of computing is going to look like.",
+          "verdict": null,
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2003-001"
+        },
+        {
+          "year": 2004,
+          "statement": "Mesh Networks — Sensor: trough, plateau in 5-10 years",
+          "verdict": "hit",
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2004-025"
+        },
+        {
+          "year": 2005,
+          "statement": "Mesh Network-Sensors: phase not stated, plateau in 2-5 years",
+          "verdict": "hit",
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2005-028"
+        },
+        {
+          "year": 2006,
+          "statement": "Mesh Networks; Sensors: phase not stated, plateau in >10 years",
+          "verdict": null,
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2006-028"
+        },
+        {
+          "year": 2007,
+          "statement": "Mesh Networks: Sensor: phase not stated, plateau in >10 years",
+          "verdict": null,
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2007-015"
+        },
+        {
+          "year": 2009,
+          "statement": "Mesh Networks: Sensor: phase not stated, plateau in >10 years",
+          "verdict": null,
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2009-019"
+        },
+        {
+          "year": 2010,
+          "statement": "Mesh Networks: Sensor: phase not stated, plateau in >10 years",
+          "verdict": null,
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2010-024"
+        },
+        {
+          "year": 2011,
+          "statement": "Mesh Networks: Sensor: phase not stated, plateau in >10 years",
+          "verdict": null,
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2011-030"
+        },
+        {
+          "year": 2012,
+          "statement": "Mesh Networks: Sensor: phase not stated, plateau in >10 years",
+          "verdict": null,
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2012-034"
+        },
+        {
+          "year": 2013,
+          "statement": "Mesh Networks: Sensor: phase not stated, plateau in >10 years",
+          "verdict": null,
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2013-032"
+        }
+      ]
+    },
     "tech:ocean-based-carbon-removal-hardware-a5a09f1d-942b-40ab-a88d-cfca1a070d39": {
       "level": 6,
       "explainer": "ocean-based-carbon-removal-hardware",
@@ -4469,6 +4626,8 @@
         "caption": "The returned water boosts natural CO₂ uptake, but the long-term durability of this removal still needs to be validated."
       },
       "description": [
+        "A full prototype has been shown to work, and use is still limited to pilots.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "An electrochemical reactor takes in seawater, locks dissolved carbon into solid carbonate minerals and returns less acidic water to the sea. That water can then absorb more carbon dioxide from the air. Kelp farms instead grow algae offshore, then sink the crop into cold deep water to hold its carbon there.",
         "Both routes aim to remove carbon dioxide and keep it out of the air for a long time. The limit is proof: in open water, the amount stored and its staying power are hard to verify."
       ],
@@ -4557,6 +4716,82 @@
         }
       ]
     },
+    "tech:undersea-sensor-grids-seabed-infrastructure-5f8a764f-e91e-4f07-859c-54bbd6885363": {
+      "level": 7,
+      "explainer": "undersea-sensor-grids-seabed-infrastructure",
+      "explainer_text": {
+        "headline": "Networked seabed sensors turn separate detections into one submarine track.",
+        "caption": "The grid can keep watch over cable routes and chokepoints, but reliability and upkeep in harsh seas remain hard."
+      },
+      "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Adoption, Fiction, Dependencies.",
+        "An undersea sensor grid links instruments on the seabed through fiber, optical or acoustic connections. Its sensors pick up sound, magnetic fields and changes in water pressure. A fiber-optic cable on the seafloor can also serve as a sensor array. The network combines separate detections into a single submarine track.",
+        "Such grids are for tracking submarines, guarding undersea cables against tampering and watching strategic chokepoints. Their hardware sits in a harsh marine environment, where keeping the network reliable and maintained is difficult."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1826",
+          "event": "Colladon and Sturm time the sound of a submerged bell across Lake Geneva, showing that underwater sound can be picked up miles away. This is the principle behind acoustic sensing.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://dosits.org/people-and-sound/history-of-underwater-acoustics/the-first-studies-of-underwater-acoustics-the-1800s",
+            "title": "The First Studies of Underwater Acoustics: The 1800s"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1882-12-19",
+          "event": "McEvoy's patent describes induction coils at a fixed position, cabled to apparatus on shore, to indicate the approach of iron vessels. No test of this fixed arrangement was found.",
+          "confidence": "high",
+          "source": {
+            "url": "https://patents.google.com/patent/US269439A/en",
+            "title": "US269439A - Charles Ambrose McEvoy"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1915-08-01",
+          "event": "Mitchell tests a wire loop at the end of Leith Pier. The loop detects a passing trawler through the induced current.",
+          "confidence": "low",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Alexander_Crichton_Mitchell",
+            "title": "Alexander Crichton Mitchell"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "1915-08",
+          "event": "A submerged detection cable is laid on the seabed of the Firth of Forth to detect passing submarines by induced voltage (Mitchell's indicator loop).",
+          "confidence": "low",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Anti-submarine_indicator_loop",
+            "title": "Anti-submarine indicator loop"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1918-04-27",
+          "event": "Indicator loops at Dumpton Gap, Broadstairs, near Margate, start operating: first recorded use of the loops, before the Scapa Flow loop minefields.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://indicatorloops.com/loopworks.htm",
+            "title": "Indicator Loops"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "1918-10-28",
+          "event": "Royal Navy indicator loop and hydrophones at Scapa Flow detect the German submarine UB-116; a controlled minefield sinks it.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Anti-submarine_indicator_loop",
+            "title": "Anti-submarine indicator loop"
+          }
+        }
+      ]
+    },
     "tech:ocean-alkalinity-enhancement-d69a134f-f05a-4c93-a047-96a9873a15b0": {
       "level": 8,
       "explainer": "ocean-alkalinity-enhancement",
@@ -4565,6 +4800,8 @@
         "caption": "The ocean holds that carbon for long periods and the water becomes less acidic, though ecological effects are still under study."
       },
       "description": [
+        "It works in real use, but use is still limited to pilots.",
+        "No record yet: Fiction, Dependencies.",
         "Ground minerals such as olivine or limestone are spread in the sea, where they dissolve and release alkalinity. This speeds up the natural weathering of rock. The alkaline water turns dissolved carbon dioxide into bicarbonate and carbonate ions, which lets the ocean absorb more from the air.",
         "The method is meant to store carbon in seawater for long periods while countering acidification, without capturing gas at a smokestack. Its limits come with the mineral: grinding it takes energy, and adding it to the sea may harm marine ecosystems."
       ],
@@ -4653,314 +4890,6 @@
         }
       ]
     },
-    "tech:autonomous-underwater-vehicles-51e91202-0221-45b1-8cb5-daa8a736ebf5": {
-      "level": 9,
-      "explainer": "autonomous-underwater-vehicles",
-      "explainer_text": {
-        "headline": "A vehicle with no crew hunts mines underwater with minimal human oversight.",
-        "caption": "Human divers face less risk, and mine clearance becomes more efficient."
-      },
-      "description": [
-        "An autonomous underwater vehicle follows a programmed mission and records data, such as sonar maps of the seabed or water properties, before returning for recovery. Satellite navigation signals do not reach underwater, so it estimates its position from its own motion, aided by inertial, speed and acoustic measurements.",
-        "These vehicles survey the seabed, study water under ice shelves and find mines while keeping divers out of danger. Onboard batteries limit endurance, and slow, delayed acoustic links prevent an operator from steering closely."
-      ],
-      "history": [
-        {
-          "level": 6,
-          "reached_on": "1957",
-          "event": "University of Washington APL built SPURV, the first US Navy AUV, and first ran it at sea on a 1957 cruise to Cobb Seamount from the tug Tatnuck.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/SPURV",
-            "title": "SPURV"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "1999",
-          "event": "Kongsberg Simrad won a contract to sell a HUGIN AUV to the US survey company C&C Technologies. The vehicle was delivered in 2000.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.ffi.no/en/news/the-story-of-hugin--an-autonomous-underwater-vehicle",
-            "title": "The story of HUGIN – an autonomous underwater vehicle"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2010",
-          "event": "Several firms (Kongsberg, HII/Bluefin and others, about ten in total) sell AUVs on the international market, and the market has matured since 2010. Navies use them for mine countermeasures.",
-          "confidence": "low",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Autonomous_underwater_vehicle",
-            "title": "Autonomous underwater vehicle"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2016,
-          "statement": "Autonomous Underwater Vehicles",
-          "verdict": "persisted",
-          "about": {
-            "title": "Autonomous Underwater Vehicles",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2017-105"
-        },
-        {
-          "year": 2019,
-          "statement": "Autonomous Underwater Vehicles",
-          "verdict": "persisted",
-          "about": {
-            "title": "Autonomous Underwater Vehicles",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2019-124"
-        },
-        {
-          "year": 2020,
-          "statement": "Drones aren’t just for air and land—they can operate underwater, too.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Autonomous Underwater Vehicles",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-192"
-        },
-        {
-          "year": 2021,
-          "statement": "Drones aren’t just for air and land.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Autonomous Underwater Vehicles",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-378"
-        },
-        {
-          "year": 2022,
-          "statement": "Drones aren’t just for air and land.",
-          "verdict": "renamed",
-          "about": {
-            "title": "Autonomous Underwater Vehicles",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-373"
-        }
-      ]
-    },
-    "tech:edna-biodiversity-monitoring-832e74c1-5dcb-470b-b688-40c77794cc13": {
-      "level": 8,
-      "explainer": "edna-biodiversity-monitoring",
-      "explainer_text": {
-        "headline": "A species can be identified from the DNA it leaves behind, without anyone seeing it.",
-        "caption": "Surveys can detect animals without catching or trapping them, and accurate names depend on a comprehensive reference database."
-      },
-      "description": [
-        "Field teams collect water, soil or air samples that hold shed skin cells, scales, feces or mucus. In the laboratory, PCR copies the DNA in these traces and high-throughput sequencing reads it. Matching the sequences against a reference database shows which species left them.",
-        "Surveys use it to record which species are present, spot invasive ones and follow recovery on restored land, without catching or seeing animals. A species missing from the reference database cannot be named, and a detection does not prove that it lives at the sampled spot."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1987",
-          "event": "Ogram, Sayler and Barkay published a method to isolate intracellular and extracellular DNA directly from sediments, the principle behind DNA traces in the environment.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://scholarship.libraries.rutgers.edu/esploro/outputs/journalArticle/The-extraction-and-purification-of-microbial/991031665791904646",
-            "title": "The extraction and purification of microbial DNA from sediments"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "2007",
-          "event": "Darling and Blum (US EPA) reviewed DNA-based tools for monitoring invasive species and set out surveys of complex environmental samples as an application still facing technical hurdles.",
-          "confidence": "low",
-          "source": {
-            "url": "https://cfpub.epa.gov/si/si_public_record_report.cfm?dirEntryId=162086&Lab=NERL",
-            "title": "DNA-based methods for monitoring invasive species: a review and prospectus"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2008-04-09",
-          "event": "Ficetola et al. detected invasive American bullfrog from DNA in aquarium and natural pond water, showing the key function.",
-          "confidence": "high",
-          "source": {
-            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2610135",
-            "title": "Species detection using environmental DNA from water samples"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2011-08-08",
-          "event": "Dejean et al. ran the eDNA detection chain (water sampling, DNA recovery, extraction, PCR) in controlled tank experiments and ponds, measuring how long bullfrog and sturgeon DNA stays detectable.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0023398",
-            "title": "Persistence of Environmental DNA in Freshwater Ecosystems"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2013-07",
-          "event": "The US Fish and Wildlife Service, with Michigan DNR choosing sites with it, took 200 water samples from the Kalamazoo River for eDNA surveillance of Asian carp; none tested positive.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://content.govdelivery.com/accounts/MIDNR/bulletins/881c5c",
-            "title": "Asian carp survey for Kalamazoo River produces negative findings"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2014",
-          "event": "eDNA became an accepted survey method for great crested newt in England in 2014 (Biggs et al. protocol approved by Natural England), with commercial providers selling sampling kits.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://learninglegacy.hs2.org.uk/document/environmental-dna-surveys-for-great-crested-newts-time-for-regulatory-changes/",
-            "title": "Environmental DNA surveys for great crested newts: time for regulatory changes"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2023,
-          "statement": "Environmental DNA, or eDNA, is genetic material found in the environment.",
-          "verdict": "persisted",
-          "about": {
-            "title": "eDNA Detection",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-025"
-        },
-        {
-          "year": 2024,
-          "statement": "Environmental DNA, or eDNA, is genetic material found in the environment.",
-          "verdict": null,
-          "about": {
-            "title": "eDNA Detection",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-240"
-        },
-        {
-          "year": 2025,
-          "statement": "Environmental DNA, or eDNA, is genetic material found in the environment.",
-          "verdict": null,
-          "about": {
-            "title": "eDNA Detection",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-287"
-        }
-      ]
-    },
-    "tech:edna-biodiversity-monitoring-4909c016-25ed-4d6c-be8e-50666ae42d18": {
-      "level": 8,
-      "explainer": "edna-biodiversity-monitoring",
-      "explainer_text": {
-        "headline": "A species can be identified from the DNA it leaves behind, without anyone seeing it.",
-        "caption": "Surveys can detect animals without catching or trapping them, and accurate names depend on a comprehensive reference database."
-      },
-      "description": [
-        "Field teams collect water, soil or air samples that hold shed skin cells, scales, feces or mucus. In the laboratory, PCR copies the DNA in these traces and high-throughput sequencing reads it. Matching the sequences against a reference database shows which species left them.",
-        "Surveys use it to record which species are present, spot invasive ones and follow recovery on restored land, without catching or seeing animals. A species missing from the reference database cannot be named, and a detection does not prove that it lives at the sampled spot."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1987",
-          "event": "Ogram, Sayler and Barkay published a method to isolate intracellular and extracellular DNA directly from sediments, the principle behind DNA traces in the environment.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://scholarship.libraries.rutgers.edu/esploro/outputs/journalArticle/The-extraction-and-purification-of-microbial/991031665791904646",
-            "title": "The extraction and purification of microbial DNA from sediments"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "2007",
-          "event": "Darling and Blum (US EPA) reviewed DNA-based tools for monitoring invasive species and set out surveys of complex environmental samples as an application still facing technical hurdles.",
-          "confidence": "low",
-          "source": {
-            "url": "https://cfpub.epa.gov/si/si_public_record_report.cfm?dirEntryId=162086&Lab=NERL",
-            "title": "DNA-based methods for monitoring invasive species: a review and prospectus"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2008-04-09",
-          "event": "Ficetola et al. detected invasive American bullfrog from DNA in aquarium and natural pond water, showing the key function.",
-          "confidence": "high",
-          "source": {
-            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2610135",
-            "title": "Species detection using environmental DNA from water samples"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2011-08-08",
-          "event": "Dejean et al. ran the eDNA detection chain (water sampling, DNA recovery, extraction, PCR) in controlled tank experiments and ponds, measuring how long bullfrog and sturgeon DNA stays detectable.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0023398",
-            "title": "Persistence of Environmental DNA in Freshwater Ecosystems"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2013-07",
-          "event": "The US Fish and Wildlife Service, with Michigan DNR choosing sites with it, took 200 water samples from the Kalamazoo River for eDNA surveillance of Asian carp; none tested positive.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://content.govdelivery.com/accounts/MIDNR/bulletins/881c5c",
-            "title": "Asian carp survey for Kalamazoo River produces negative findings"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2014",
-          "event": "eDNA became an accepted survey method for great crested newt in England in 2014 (Biggs et al. protocol approved by Natural England), with commercial providers selling sampling kits.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://learninglegacy.hs2.org.uk/document/environmental-dna-surveys-for-great-crested-newts-time-for-regulatory-changes/",
-            "title": "Environmental DNA surveys for great crested newts: time for regulatory changes"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2023,
-          "statement": "Environmental DNA, or eDNA, is genetic material found in the environment.",
-          "verdict": "persisted",
-          "about": {
-            "title": "eDNA Detection",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-025"
-        },
-        {
-          "year": 2024,
-          "statement": "Environmental DNA, or eDNA, is genetic material found in the environment.",
-          "verdict": null,
-          "about": {
-            "title": "eDNA Detection",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-240"
-        },
-        {
-          "year": 2025,
-          "statement": "Environmental DNA, or eDNA, is genetic material found in the environment.",
-          "verdict": null,
-          "about": {
-            "title": "eDNA Detection",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-287"
-        }
-      ]
-    },
     "tech:last-mile-drone-delivery-c4fd7bd0-552e-420d-8a28-9d6617bcf886": {
       "level": 9,
       "explainer": "last-mile-drone-delivery",
@@ -4969,6 +4898,8 @@
         "caption": "It navigates around obstacles and locates the destination itself, which could cut delivery from hours to minutes."
       },
       "description": [
+        "It is fully proven, but commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "A delivery drone picks up a package at a distribution center and flies it toward the customer. Satellite positioning guides the route, while cameras and other sensors detect obstacles. On arrival, the aircraft uses this navigation system to locate the delivery point precisely.",
         "The job is to move small, urgent or hard-to-reach deliveries without depending on roads and their traffic, such as taking blood samples or medicines to remote places. Its built-in limit is the battery, which has to power the whole flight."
       ],
@@ -5217,418 +5148,483 @@
         }
       ]
     },
-    "tech:camera-guided-spot-spraying-510a4bb2-839e-4cfa-a21e-5e8da4d9a373": {
-      "level": 9,
-      "description": [
-        "Sensors or cameras along the spray boom watch the ground ahead of the nozzles and switch on only those above a detected weed. Some systems sense light from chlorophyll to find living plants on bare soil or stubble. Others use artificial intelligence to tell weeds from crops.",
-        "Spot spraying saves herbicide compared with spraying a whole field, and the saving shrinks as weeds grow denser. Sensors that only detect green cannot separate a weed from a crop, and camera models can miss weeds."
-      ],
-      "history": [
-        {
-          "level": 3,
-          "reached_on": "1976-06",
-          "event": "Hooper, Harries and Ambler published a photoelectric sensor that tells plant material from soil by the ratio of visible to near-infrared reflected light.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://doi.org/10.1016/0021-8634(76)90069-X",
-            "title": null
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1983-07",
-          "event": "Haggar, Stent and Isaac reported a prototype hand-held patch sprayer, triggered by red and near-infrared reflectance, and field-tested it on patches of grass.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://doi.org/10.1016/0021-8634(83)90066-5",
-            "title": null
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "1992",
-          "event": "Hayes Spraying, an Australian spraying contractor, records running the first Australian weed detection sprayer, a Detectspray.",
-          "confidence": "low",
-          "source": {
-            "url": "https://hayesspraying.com.au/history/",
-            "title": "History - Hayes Spraying"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "1993-12-03",
-          "event": "The Detectspray weed-sensing sprayer was on sale through Concord Manufacturing of Fargo, with a listed base price of US$3,253 plus US$800 per nozzle as of this date.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://bac-lac.wayback.archive-it.org/web/20061207184900/http://www1.agric.gov.ab.ca/$department/deptdocs.nsf/all/eng7995",
-            "title": "Detectspray weed-sensing sprayer (Alberta Agriculture)"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2023-05-02",
-          "event": "WeedSmart reported that about 70% of grain businesses in Queensland and northern New South Wales own an optical spot sprayer or use a contractor who does, with several brands in use.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.weedsmart.org.au/content/expanded-options-for-spot-sprayers/",
-            "title": "Expanded options for spot sprayers"
-          }
-        }
-      ]
-    },
-    "tech:autonomous-threat-detection-7667681f-4aaa-4735-9e1d-28311880b31a": {
+    "tech:edna-biodiversity-monitoring-832e74c1-5dcb-470b-b688-40c77794cc13": {
       "level": 8,
-      "explainer": "autonomous-threat-detection",
+      "explainer": "edna-biodiversity-monitoring",
       "explainer_text": {
-        "headline": "AI learns what normal looks like, then links departures from it across domains.",
-        "caption": "Subtle correlations that human operators miss can surface before a threat escalates."
+        "headline": "A species can be identified from the DNA it leaves behind, without anyone seeing it.",
+        "caption": "Surveys can detect animals without catching or trapping them, and accurate names depend on a comprehensive reference database."
       },
       "description": [
-        "Threat detection models take in streams from radar, radio receivers, network traffic and behavioral records. Deep learning establishes what normal activity looks like and flags departures that suggest hostile intent. Processors near the sensors analyze data in real time, and a central fusion engine links findings from different domains.",
-        "The system keeps constant watch for defense and for the protection of critical infrastructure. By correlating cyber, electronic and physical signals, it can reveal subtle connections that human operators monitoring each source would miss."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1980",
-          "event": "James P. Anderson's report 'Computer Security Threat Monitoring and Surveillance' formulated the application: use audit records to identify computer misuse, with a threat taxonomy and changes to audit subsystems.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.pearsonhighered.com/assets/samplechapter/0/1/3/0/0130259608.pdf",
-            "title": "Sample chapter on the history of intrusion detection"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1985",
-          "event": "SRI built the first IDES prototype on a SUN/3 workstation as proof of concept; it showed that departures from normal user behavior can be detected in real time.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://csl.sri.com/programs/intrusion/history.html",
-            "title": "SRI intrusion detection research history"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1988-10",
-          "event": "SRI completed the Enhanced IDES prototype, a real-time intrusion-detection expert system with more users, event types and detection measures, combining behavior profiles and rules.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://csl.sri.com/programs/intrusion/history.html",
-            "title": "SRI intrusion detection research history"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "1998",
-          "event": "In the DARPA evaluation, research intrusion detection systems were inserted into the Air Force Research Laboratory network test bed to identify attack sessions in real time during normal activity.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.ll.mit.edu/r-d/datasets/1998-darpa-intrusion-detection-evaluation-dataset",
-            "title": "1998 DARPA Intrusion Detection Evaluation Dataset"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2015",
-          "event": "The Dstl-funded SAPIENT system of autonomous sensors and a fusion module was demonstrated in realistic base protection scenarios with live sensors and targets, assessing threats without human control.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.gov.uk/government/news/plug-and-play-autonomous-sensors",
-            "title": "Plug and play autonomous sensors"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2018-03",
-          "event": "Anduril ran Lattice AI sensor towers in a pilot with DHS and a local Border Patrol office; the AI detected people and sent real-time alerts to CBP agents. The Texas test ran from March 2018, with a San Diego pilot in early 2018.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://techcrunch.com/2018/06/11/anduril-lattice-sentry-palmer-luckey",
-            "title": "Palmer Luckey's defense company Anduril is already leading to arrests at the southern border"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2020-09",
-          "event": "US Customs and Border Protection paid Anduril $36 million for AI-powered autonomous surveillance towers that detect people crossing the border and alert agents.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://techcrunch.com/2020/09/10/anduril-cbp-ghost-2020/",
-            "title": "Anduril wins CBP contract for autonomous surveillance towers"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2025,
-          "statement": "As aerial threats grow more diverse and sophisticated, AI has emerged as the backbone of modern military defense systems.",
-          "verdict": null,
-          "about": {
-            "title": "AI as a Shield",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-048"
-        }
-      ]
-    },
-    "tech:undersea-sensor-grids-seabed-infrastructure-5f8a764f-e91e-4f07-859c-54bbd6885363": {
-      "level": 7,
-      "explainer": "undersea-sensor-grids-seabed-infrastructure",
-      "explainer_text": {
-        "headline": "Networked seabed sensors turn separate detections into one submarine track.",
-        "caption": "The grid can keep watch over cable routes and chokepoints, but reliability and upkeep in harsh seas remain hard."
-      },
-      "description": [
-        "An undersea sensor grid links instruments on the seabed through fiber, optical or acoustic connections. Its sensors pick up sound, magnetic fields and changes in water pressure. A fiber-optic cable on the seafloor can also serve as a sensor array. The network combines separate detections into a single submarine track.",
-        "Such grids are for tracking submarines, guarding undersea cables against tampering and watching strategic chokepoints. Their hardware sits in a harsh marine environment, where keeping the network reliable and maintained is difficult."
+        "It works in real use, but use is still limited to pilots.",
+        "No record yet: Cost, Fiction, Dependencies.",
+        "Field teams collect water, soil or air samples that hold shed skin cells, scales, feces or mucus. In the laboratory, PCR copies the DNA in these traces and high-throughput sequencing reads it. Matching the sequences against a reference database shows which species left them.",
+        "Surveys use it to record which species are present, spot invasive ones and follow recovery on restored land, without catching or seeing animals. A species missing from the reference database cannot be named, and a detection does not prove that it lives at the sampled spot."
       ],
       "history": [
         {
           "level": 1,
-          "reached_on": "1826",
-          "event": "Colladon and Sturm time the sound of a submerged bell across Lake Geneva, showing that underwater sound can be picked up miles away. This is the principle behind acoustic sensing.",
+          "reached_on": "1987",
+          "event": "Ogram, Sayler and Barkay published a method to isolate intracellular and extracellular DNA directly from sediments, the principle behind DNA traces in the environment.",
           "confidence": "medium",
           "source": {
-            "url": "https://dosits.org/people-and-sound/history-of-underwater-acoustics/the-first-studies-of-underwater-acoustics-the-1800s",
-            "title": "The First Studies of Underwater Acoustics: The 1800s"
+            "url": "https://scholarship.libraries.rutgers.edu/esploro/outputs/journalArticle/The-extraction-and-purification-of-microbial/991031665791904646",
+            "title": "The extraction and purification of microbial DNA from sediments"
           }
         },
         {
           "level": 2,
-          "reached_on": "1882-12-19",
-          "event": "McEvoy's patent describes induction coils at a fixed position, cabled to apparatus on shore, to indicate the approach of iron vessels. No test of this fixed arrangement was found.",
-          "confidence": "high",
+          "reached_on": "2007",
+          "event": "Darling and Blum (US EPA) reviewed DNA-based tools for monitoring invasive species and set out surveys of complex environmental samples as an application still facing technical hurdles.",
+          "confidence": "low",
           "source": {
-            "url": "https://patents.google.com/patent/US269439A/en",
-            "title": "US269439A - Charles Ambrose McEvoy"
+            "url": "https://cfpub.epa.gov/si/si_public_record_report.cfm?dirEntryId=162086&Lab=NERL",
+            "title": "DNA-based methods for monitoring invasive species: a review and prospectus"
           }
         },
         {
           "level": 3,
-          "reached_on": "1915-08-01",
-          "event": "Mitchell tests a wire loop at the end of Leith Pier. The loop detects a passing trawler through the induced current.",
-          "confidence": "low",
+          "reached_on": "2008-04-09",
+          "event": "Ficetola et al. detected invasive American bullfrog from DNA in aquarium and natural pond water, showing the key function.",
+          "confidence": "high",
           "source": {
-            "url": "https://en.wikipedia.org/wiki/Alexander_Crichton_Mitchell",
-            "title": "Alexander Crichton Mitchell"
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2610135",
+            "title": "Species detection using environmental DNA from water samples"
           }
         },
         {
           "level": 5,
-          "reached_on": "1915-08",
-          "event": "A submerged detection cable is laid on the seabed of the Firth of Forth to detect passing submarines by induced voltage (Mitchell's indicator loop).",
-          "confidence": "low",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Anti-submarine_indicator_loop",
-            "title": "Anti-submarine indicator loop"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "1918-04-27",
-          "event": "Indicator loops at Dumpton Gap, Broadstairs, near Margate, start operating: first recorded use of the loops, before the Scapa Flow loop minefields.",
+          "reached_on": "2011-08-08",
+          "event": "Dejean et al. ran the eDNA detection chain (water sampling, DNA recovery, extraction, PCR) in controlled tank experiments and ponds, measuring how long bullfrog and sturgeon DNA stays detectable.",
           "confidence": "medium",
           "source": {
-            "url": "https://indicatorloops.com/loopworks.htm",
-            "title": "Indicator Loops"
+            "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0023398",
+            "title": "Persistence of Environmental DNA in Freshwater Ecosystems"
           }
         },
         {
           "level": 7,
-          "reached_on": "1918-10-28",
-          "event": "Royal Navy indicator loop and hydrophones at Scapa Flow detect the German submarine UB-116; a controlled minefield sinks it.",
+          "reached_on": "2013-07",
+          "event": "The US Fish and Wildlife Service, with Michigan DNR choosing sites with it, took 200 water samples from the Kalamazoo River for eDNA surveillance of Asian carp; none tested positive.",
           "confidence": "medium",
           "source": {
-            "url": "https://en.wikipedia.org/wiki/Anti-submarine_indicator_loop",
-            "title": "Anti-submarine indicator loop"
-          }
-        }
-      ]
-    },
-    "tech:field-iot-sensor-networks-f478dc1e-e62f-49cd-b024-4af277e9bbb6": {
-      "level": 9,
-      "explainer": "field-iot-sensor-networks",
-      "explainer_text": {
-        "headline": "Sensors across the farm report continuously, replacing occasional samples taken by hand.",
-        "caption": "Growers see how conditions differ across a field and can act on the patch that needs it, instead of relying on a few readings."
-      },
-      "description": [
-        "Sensor nodes placed in fields and farm buildings take readings of local conditions and machinery. They send the data over long-range, low-power radio or cellular links, such as LoRaWAN or NB-IoT. Some nodes process readings themselves and raise an alert at once, without waiting for a central system.",
-        "Continuous readings replace occasional samples taken by hand. Growers can see how conditions differ across a field and treat only the patch that needs it. Monitoring machinery also helps them service equipment before it fails."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1980-12-30",
-          "event": "Michael Hirsch (Energy Management Corporation) filed a patent for an irrigation control system. Soil sensor stations in each field measure soil moisture at several depths and report by radio to a central computer, together with weather-station data.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://patents.google.com/patent/US4396149A/en",
-            "title": "US4396149A - Irrigation control system"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1999",
-          "event": "NASA JPL (Kevin Delin, Shannon Jackson) built a Sensor Web pod in the lab: radio transmitter and receiver, microcontroller, lithium battery and sensors, about 50 g and under $50 in parts. The pod was built to show that the Sensor Web concept works.",
-          "confidence": "high",
-          "source": {
-            "url": "https://mdpi.com/1424-8220/2/7/270/htm",
-            "title": "The Sensor Web: A Macro-Instrument for Coordinated Sensing (Sensors, 2002)"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2000-06",
-          "event": "JPL began testing wireless Sensor Web pods in a greenhouse at the Huntington Botanical Gardens. The pods measure temperature, humidity, soil moisture and light, and pass data between pods to the Internet.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.jpl.nasa.gov/news/back-to-the-garden-nasa-goes-from-plants-to-planets/",
-            "title": "Back to the Garden: NASA Goes from Plants to Planets"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2003-05",
-          "event": "Intel Research ran a TinyOS/TinyDB wireless sensor network that monitored grape micro-climates in a working Oregon vineyard (owner named in the report). It guided irrigation and frost decisions.",
-          "confidence": "low",
-          "source": {
-            "url": "https://hardware.slashdot.org/story/03/05/22/126259/wireless-wine-monitoring",
-            "title": "Wireless Wine Monitoring (Slashdot, linking a Globe and Mail report)"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2004-07",
-          "event": "Accenture trialled a wireless mesh sensor network at Pickberry Vineyards, Sonoma. Sensors measured soil moisture, leaf moisture and air temperature, and data went by cellular link to a server.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://we-make-money-not-art.com/wifi_in_the_vineyards/",
-            "title": "Wifi in the vineyards"
+            "url": "https://content.govdelivery.com/accounts/MIDNR/bulletins/881c5c",
+            "title": "Asian carp survey for Kalamazoo River produces negative findings"
           }
         },
         {
           "level": 8,
-          "reached_on": "2008-04",
-          "event": "Crossbow Technology began shipping the eKo Pro Series, a solar-powered, self-configuring wireless mesh crop-monitoring system. The starter kit has a gateway, three nodes, six soil moisture and temperature sensors and a web application.",
+          "reached_on": "2014",
+          "event": "eDNA became an accepted survey method for great crested newt in England in 2014 (Biggs et al. protocol approved by Natural England), with commercial providers selling sampling kits.",
           "confidence": "medium",
           "source": {
-            "url": "https://newatlas.com/eko-pro-series-wireless-crop-monitoring/8764",
-            "title": "Good Thinking (eKo Pro Series announcement, 2008-02-12)"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2024",
-          "event": "Several suppliers sell wireless soil-moisture sensor systems. A University of Arizona Extension analysis compares nine products from several vendors and seven service providers, mostly over LoRaWAN or other wireless links.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.extension.arizona.edu/publication/guidance-soil-moisture-sensor-selection-market-analysis-and-decision-making-strategies",
-            "title": "Guidance for Soil Moisture Sensor Selection: Market Analysis and Decision-Making Strategies"
+            "url": "https://learninglegacy.hs2.org.uk/document/environmental-dna-surveys-for-great-crested-newts-time-for-regulatory-changes/",
+            "title": "Environmental DNA surveys for great crested newts: time for regulatory changes"
           }
         }
       ],
       "forecasts": [
         {
-          "year": 2003,
-          "statement": "Low-power wireless sensor networks are spearheading what the future of computing is going to look like.",
+          "year": 2023,
+          "statement": "Environmental DNA, or eDNA, is genetic material found in the environment.",
+          "verdict": "persisted",
+          "about": {
+            "title": "eDNA Detection",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-025"
+        },
+        {
+          "year": 2024,
+          "statement": "Environmental DNA, or eDNA, is genetic material found in the environment.",
           "verdict": null,
           "about": {
-            "title": "Mesh Networks — Sensor",
-            "relation": "narrower"
+            "title": "eDNA Detection",
+            "relation": "same"
           },
-          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2003-001"
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-240"
         },
         {
-          "year": 2004,
-          "statement": "Mesh Networks — Sensor: trough, plateau in 5-10 years",
-          "verdict": "hit",
-          "about": {
-            "title": "Mesh Networks — Sensor",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2004-025"
-        },
-        {
-          "year": 2005,
-          "statement": "Mesh Network-Sensors: phase not stated, plateau in 2-5 years",
-          "verdict": "hit",
-          "about": {
-            "title": "Mesh Networks — Sensor",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2005-028"
-        },
-        {
-          "year": 2006,
-          "statement": "Mesh Networks; Sensors: phase not stated, plateau in >10 years",
+          "year": 2025,
+          "statement": "Environmental DNA, or eDNA, is genetic material found in the environment.",
           "verdict": null,
           "about": {
-            "title": "Mesh Networks — Sensor",
-            "relation": "narrower"
+            "title": "eDNA Detection",
+            "relation": "same"
           },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2006-028"
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-287"
+        }
+      ]
+    },
+    "tech:edna-biodiversity-monitoring-4909c016-25ed-4d6c-be8e-50666ae42d18": {
+      "level": 8,
+      "explainer": "edna-biodiversity-monitoring",
+      "explainer_text": {
+        "headline": "A species can be identified from the DNA it leaves behind, without anyone seeing it.",
+        "caption": "Surveys can detect animals without catching or trapping them, and accurate names depend on a comprehensive reference database."
+      },
+      "description": [
+        "It works in real use, but use is still limited to pilots.",
+        "No record yet: Cost, Fiction, Dependencies.",
+        "Field teams collect water, soil or air samples that hold shed skin cells, scales, feces or mucus. In the laboratory, PCR copies the DNA in these traces and high-throughput sequencing reads it. Matching the sequences against a reference database shows which species left them.",
+        "Surveys use it to record which species are present, spot invasive ones and follow recovery on restored land, without catching or seeing animals. A species missing from the reference database cannot be named, and a detection does not prove that it lives at the sampled spot."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1987",
+          "event": "Ogram, Sayler and Barkay published a method to isolate intracellular and extracellular DNA directly from sediments, the principle behind DNA traces in the environment.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://scholarship.libraries.rutgers.edu/esploro/outputs/journalArticle/The-extraction-and-purification-of-microbial/991031665791904646",
+            "title": "The extraction and purification of microbial DNA from sediments"
+          }
         },
         {
-          "year": 2007,
-          "statement": "Mesh Networks: Sensor: phase not stated, plateau in >10 years",
-          "verdict": null,
-          "about": {
-            "title": "Mesh Networks — Sensor",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2007-015"
+          "level": 2,
+          "reached_on": "2007",
+          "event": "Darling and Blum (US EPA) reviewed DNA-based tools for monitoring invasive species and set out surveys of complex environmental samples as an application still facing technical hurdles.",
+          "confidence": "low",
+          "source": {
+            "url": "https://cfpub.epa.gov/si/si_public_record_report.cfm?dirEntryId=162086&Lab=NERL",
+            "title": "DNA-based methods for monitoring invasive species: a review and prospectus"
+          }
         },
         {
-          "year": 2009,
-          "statement": "Mesh Networks: Sensor: phase not stated, plateau in >10 years",
-          "verdict": null,
-          "about": {
-            "title": "Mesh Networks — Sensor",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2009-019"
+          "level": 3,
+          "reached_on": "2008-04-09",
+          "event": "Ficetola et al. detected invasive American bullfrog from DNA in aquarium and natural pond water, showing the key function.",
+          "confidence": "high",
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2610135",
+            "title": "Species detection using environmental DNA from water samples"
+          }
         },
         {
-          "year": 2010,
-          "statement": "Mesh Networks: Sensor: phase not stated, plateau in >10 years",
-          "verdict": null,
-          "about": {
-            "title": "Mesh Networks — Sensor",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2010-024"
+          "level": 5,
+          "reached_on": "2011-08-08",
+          "event": "Dejean et al. ran the eDNA detection chain (water sampling, DNA recovery, extraction, PCR) in controlled tank experiments and ponds, measuring how long bullfrog and sturgeon DNA stays detectable.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0023398",
+            "title": "Persistence of Environmental DNA in Freshwater Ecosystems"
+          }
         },
         {
-          "year": 2011,
-          "statement": "Mesh Networks: Sensor: phase not stated, plateau in >10 years",
-          "verdict": null,
-          "about": {
-            "title": "Mesh Networks — Sensor",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2011-030"
+          "level": 7,
+          "reached_on": "2013-07",
+          "event": "The US Fish and Wildlife Service, with Michigan DNR choosing sites with it, took 200 water samples from the Kalamazoo River for eDNA surveillance of Asian carp; none tested positive.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://content.govdelivery.com/accounts/MIDNR/bulletins/881c5c",
+            "title": "Asian carp survey for Kalamazoo River produces negative findings"
+          }
         },
         {
-          "year": 2012,
-          "statement": "Mesh Networks: Sensor: phase not stated, plateau in >10 years",
-          "verdict": null,
+          "level": 8,
+          "reached_on": "2014",
+          "event": "eDNA became an accepted survey method for great crested newt in England in 2014 (Biggs et al. protocol approved by Natural England), with commercial providers selling sampling kits.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://learninglegacy.hs2.org.uk/document/environmental-dna-surveys-for-great-crested-newts-time-for-regulatory-changes/",
+            "title": "Environmental DNA surveys for great crested newts: time for regulatory changes"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "Environmental DNA, or eDNA, is genetic material found in the environment.",
+          "verdict": "persisted",
           "about": {
-            "title": "Mesh Networks — Sensor",
-            "relation": "narrower"
+            "title": "eDNA Detection",
+            "relation": "same"
           },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2012-034"
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-025"
         },
         {
-          "year": 2013,
-          "statement": "Mesh Networks: Sensor: phase not stated, plateau in >10 years",
+          "year": 2024,
+          "statement": "Environmental DNA, or eDNA, is genetic material found in the environment.",
           "verdict": null,
           "about": {
-            "title": "Mesh Networks — Sensor",
-            "relation": "narrower"
+            "title": "eDNA Detection",
+            "relation": "same"
           },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2013-032"
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-240"
+        },
+        {
+          "year": 2025,
+          "statement": "Environmental DNA, or eDNA, is genetic material found in the environment.",
+          "verdict": null,
+          "about": {
+            "title": "eDNA Detection",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-287"
+        }
+      ]
+    },
+    "tech:disease-detection-ai-e6de6af5-c002-426c-9cd9-cfdef115192a": {
+      "level": 6,
+      "explainer": "disease-detection-ai",
+      "explainer_text": {
+        "headline": "A camera can pick up stress inside a leaf, often before any symptom is visible.",
+        "caption": "A neural network on a phone or field device can flag it offline, with accuracy that depends on local training data."
+      },
+      "description": [
+        "A full prototype has been shown to work, and commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
+        "Smartphones, field cameras and drones supply images of plants. A neural network trained on labeled examples of healthy and affected crops classifies what it sees. Near-infrared and thermal readings can reveal stress, such as changes in leaf temperature, that the eye misses. The model can run offline on a phone or field device.",
+        "Farmers can get a diagnosis in the field without waiting for an agronomist or a laboratory test. Accuracy depends on training data that matches the local conditions, crop varieties and disease strains."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1956",
+          "event": "Colwell showed in Hilgardia that photo interpreters can detect cereal disease infection centres (wheat and oat rusts) on aerial photographs early enough for control, and estimate severity from large-scale colour photographs. This is the principle that crop disease can be read from images.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://econpapers.repec.org/RePEc:ags:hilgar:381798",
+            "title": "Determining the prevalence of certain cereal crop diseases by means of aerial photography"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "2010-07-27",
+          "event": "The Institute of Vegetables and Flowers filed a patent for a machine-vision method and system for real-time diagnosis of vegetable leaf diseases in fields and greenhouses.",
+          "confidence": "low",
+          "source": {
+            "url": "https://patents.google.com/patent/CN102334422A/en",
+            "title": "CN102334422A - Machine vision based real-time diagnosis method and system of vegetable leaf diseases"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "2016-04-11",
+          "event": "Mohanty, Hughes and Salathé trained a deep CNN on 54,306 PlantVillage leaf images and classified 14 crops and 26 diseases at 99.35% on held-out data (lab-condition images).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://arxiv.org/abs/1604.03169",
+            "title": "Using Deep Learning for Image-Based Plant Disease Detection"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2017",
+          "event": "Johannes et al. (Tecnalia, BASF) reported a mobile-capture image diagnosis algorithm for septoria, rust and tan spot of wheat, tested with 7 mobile devices on more than 3500 images from pilot sites in Spain and Germany.",
+          "confidence": "low",
+          "source": {
+            "url": "https://agris.fao.org/search/en/records/65df8f607c7033e84bee1ebd",
+            "title": "Automatic plant disease diagnosis using mobile capture devices, applied on a wheat use case"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2018-05-04",
+          "event": "Cassava disease CNN deployed in a mobile app and tested on images and video of 720 diseased leaflets in a field in Tanzania.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://arxiv.org/abs/1805.08692",
+            "title": "Assessing a mobile-based deep learning model for plant disease surveillance"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2020-12-18",
+          "event": "Mrisho et al. evaluated the offline PlantVillage Nuru object-detection app in the field in Tanzania (Mkuranga) and Kenya (Busia) against researchers, extension officers and farmers; Nuru diagnosed cassava CMD and CBSD at 65%, above extension agents (40-58%) and farmers (18-31%).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7775399",
+            "title": "Accuracy of a Smartphone-Based Object Detection Model, PlantVillage Nuru, in Identifying the Foliar Symptoms of the Viral Diseases of Cassava–CMD and CBSD"
+          }
+        }
+      ]
+    },
+    "tech:autonomous-ground-combat-and-patrol-vehicles-d15e6833-6f2c-41bd-8b64-9db250c2848a": {
+      "level": 7,
+      "explainer": "autonomous-ground-combat-and-patrol-vehicles",
+      "explainer_text": {
+        "headline": "The vehicle reads the terrain and steers itself, so a patrol can go ahead without a soldier on board.",
+        "caption": "This reduces soldier exposure in high-risk areas, and Israel's Guardium has been operational along the Gaza border since 2008."
+      },
+      "description": [
+        "A prototype works in real conditions, and commercial use is at an early stage.",
+        "No record yet: Dependencies.",
+        "An all-terrain chassis carries laser ranging and thermal cameras that read the ground ahead. Onboard software uses these readings to steer the vehicle, including where satellite navigation is unavailable. Interchangeable mission modules equip it for tasks such as reconnaissance, casualty evacuation, mine breaching or remote weapons support.",
+        "The job is to go into dangerous places, such as a minefield or an exposed patrol route, in a soldier's place. Its limits are cluttered terrain, which makes self-driving harder, and jamming, which can disrupt communication with human operators."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1950-05",
+          "event": "W. Grey Walter reported mechanical tortoises with two sensory organs and two electronic nerve cells that behaved autonomously. The article describes the principle of a self-steering machine, not a defense vehicle.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.scientificamerican.com/article/an-imitation-of-life/",
+            "title": "An Imitation of Life"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1964-04",
+          "event": "SRI proposed research on 'Intelligent Automata', later titled 'Intelligent Automata to Reconnaissance', which applied a mobile robot to military reconnaissance. The robot, Shakey, did not yet exist.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Shakey_the_robot",
+            "title": "Shakey the robot"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1969",
+          "event": "SRI reported an experimental facility in which a computer controlled a wheeled vehicle with a TV camera and other sensors, processing sensor data and planning motor actions to carry out tasks.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://ijcai.org/proceedings/1969/44",
+            "title": "A Mobile Automaton: An Application of Artificial Intelligence Techniques"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2004-12-07",
+          "event": "IAI's Lahav unit had developed and trialled the Guardium perimeter-patrol robot on a modified Tomcar chassis (80 km/h, 8 to 12 hours, 300 kg payload).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.flightglobal.com/ground-vehicle-studies-roll-on/58013.article",
+            "title": "Ground vehicle studies roll on"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2008-04-28",
+          "event": "The Guardium unmanned vehicle was shown working as a full prototype: it follows preprogrammed routes, drives through cities and scans the border with cameras. The IDF said it had not yet entered operational service.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.nbcnews.com/news/amp/wbna24356078",
+            "title": "Israeli military enlists robotic soldier"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2008-10",
+          "event": "The IDF received the first trial Guardium UGV system and ran it in test and evaluation. The vehicle had taken part in security missions along Israel's borders, with a first operational unit planned for that year.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.australiandefence.com.au/56949320-F807-11DD-8DFE0050568C22C9",
+            "title": "News Review: UGVs on the move in Israel | ADM Oct 08"
+          }
+        }
+      ]
+    },
+    "tech:ai-biodiversity-monitoring-1b7685fa-8a46-4998-866a-9a869c31f87a": {
+      "level": 7,
+      "explainer": "ai-biodiversity-monitoring",
+      "explainer_text": {
+        "headline": "Machine learning reads field data to identify species and spot threats, beyond the reach of manual surveys.",
+        "caption": "Sound, camera, satellite and eDNA data from remote areas can raise early alerts for illegal logging, poaching or deforestation."
+      },
+      "description": [
+        "A prototype works in real conditions, and commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
+        "The monitoring network gathers data from acoustic sensors, camera traps, satellite imagery and eDNA samples, which hold genetic traces left by organisms. Machine learning models recognize animals in images and classify recorded sounds, including specific calls or distress signals. The same analysis picks out threats, such as the noise of a chainsaw, and can send an alert to rangers.",
+        "It is meant to watch large or remote areas continuously, where traditional surveys send specialists to cover small areas at infrequent intervals. Early warnings of illegal logging, poaching or deforestation give authorities a chance to step in before the damage grows."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1994-12-21",
+          "event": "Ontario Hydro's patent application EP0629996A2 was published. It describes a system that records wildlife sounds and uses neural networks to identify species, to monitor large areas with little labour. It reports no test results.",
+          "confidence": "high",
+          "source": {
+            "url": "https://patents.google.com/patent/EP0629996A2/en",
+            "title": "EP0629996A2 - Automated intelligent monitoring system"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1997-12",
+          "event": "Kogan and Margoliash (Univ. of Chicago) compared dynamic time warping and hidden Markov models for automatic recognition of bird song units in continuous recordings of zebra finches and indigo buntings.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://auditory.org/asamtgs/asa97snd/4pABa/4pABa4.html",
+            "title": "Automated recognition of bird song elements from continuous recordings (ASA 134th Meeting)"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2004-07-30",
+          "event": "Wildlife Acoustics filed a patent reporting a built prototype that identifies bird species from vocalizations, with 101 vocalizations from 60 species and 1,389 of 1,415 phrases classified correctly (tested on training data).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US7454334B2/en",
+            "title": "US7454334B2 - Method and apparatus for automatically identifying animal species from their vocalizations"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2017-03-16",
+          "event": "Norouzzadeh et al. showed deep CNNs identify, count and describe animals in 3.2 million real Snapshot Serengeti camera-trap images (48 species) at over 93.8% accuracy.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://arxiv.org/abs/1703.05830",
+            "title": "Automatically identifying, counting, and describing wild animals in camera-trap images with deep learning"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2017-07",
+          "event": "Singita Grumeti Fund began operating a TrailGuard AI camera with image recognition at Grumeti Game Reserve, one unit in July 2017, then six more.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://news.mongabay.com/2018/06/this-tiny-camera-aims-to-catch-poachers-before-they-kill/",
+            "title": "This tiny camera aims to catch poachers before they kill"
+          }
+        }
+      ]
+    },
+    "tech:multi-scale-climate-simulation-engines-dd049e2a-5d01-4475-8c7c-e98ae0f5f6ae": {
+      "level": 6,
+      "explainer": "multi-scale-climate-simulation-engines",
+      "explainer_text": {
+        "headline": "AI downscalers turn coarse global physics into detail down to city blocks.",
+        "caption": "Infrastructure owners, insurers and governments can stress-test assets against events such as storm surge."
+      },
+      "description": [
+        "A full prototype has been shown to work, and use is still limited to pilots.",
+        "No record yet: Cost, Rules, Fiction, Dependencies.",
+        "A multi-scale climate engine starts with a traditional Earth system model, which simulates global circulation on a coarse grid. It takes in diverse observations to keep the simulation tied to real conditions. AI downscalers then translate the coarse results into local detail finer than a kilometer. Machine learning stand-ins for parts of the physics, running on graphics processors, make many scenarios practical to compute.",
+        "The engine is for testing how buildings, grids, ports or crops would fare under different emissions scenarios, including several hazards striking together. Its AI components only approximate the physics they stand in for, so their output has to be validated."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1984-10",
+          "event": "Kim, Gates and colleagues reported that local and mesoscale temperature and precipitation at Oregon stations relate statistically to large-scale values, the principle behind downscaling global climate output to local scales.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://api.openalex.org/works/W2092610385",
+            "title": "The Statistical Problem of Climate Inversion: Determination of the Relationship between Local and Large-Scale Climate"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1999-03",
+          "event": "ECMWF scientists tested NeuroFlux, a neural-network longwave radiation scheme, inside the ECMWF atmospheric model, in climate simulations and ten-day forecasts. Journal paper 1998; only the 1999 memo was opened.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.ecmwf.int/en/elibrary/73993-use-neural-network-based-longwave-radiative-transfer-scheme-ecmwfatmospheric",
+            "title": "Use of a neural network-based longwave radiative transfer scheme in the ECMWF atmospheric model"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2024-06-10",
+          "event": "Destination Earth ended its implementation phase with a launch event at LUMI. The Climate DT had produced prototype multi-decadal 5 km climate projections, and the Extremes DT had run regularly since December 2023.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.ecmwf.int/node/29081",
+            "title": "Destination Earth Phase II launch at LUMI"
+          }
         }
       ]
     },
@@ -5640,6 +5636,8 @@
         "caption": "The vehicle navigates without human intervention, though bad weather and unpredictable edge cases remain hard."
       },
       "description": [
+        "It is fully proven, but commercial use is at an early stage.",
+        "No record yet: Barriers, Dependencies.",
         "Cameras and radar, often joined by laser-based LiDAR, observe the road around the vehicle. Onboard computers combine these signals into one model of the surroundings. Machine learning software detects objects in that model and predicts how they move. Planning software then chooses a path and controls the vehicle along it.",
         "Such vehicles are meant to carry passengers or goods with no person at the wheel, as in robotaxis, delivery pods and freight trucks. The limit lies in perception and judgment: bad weather can hamper the sensors, and rare road situations can confuse the software."
       ],
@@ -5828,119 +5826,76 @@
         }
       ]
     },
-    "tech:autonomous-marine-vessels-c3aeecec-6bcf-471f-99d2-591450771034": {
+    "tech:agricultural-drone-spraying-and-sensing-422e445f-758a-48f0-a3c0-ea38e8f6480c": {
       "level": 8,
-      "explainer": "autonomous-cargo-vessels",
-      "explainer_text": {
-        "headline": "On an unmanned cargo ship, software spots a collision risk and changes course.",
-        "caption": "Singapore is testing autonomous and remotely operated vessels in its strait, a route used by over 1,000 vessels daily."
-      },
       "description": [
-        "The ship's navigation software processes onboard sensor data in real time to plan the route, avoid collisions and respond to weather. Staff at a shore control center supervise the voyage over satellite links and intervene when the onboard systems need help.",
-        "The aim is to move cargo with fewer people aboard, or none, whether on short coastal routes or across open ocean."
+        "It works in real use.",
+        "No record yet: Barriers, Adoption, Dependencies.",
+        "A spraying drone carries a tank and nozzles below one or more rotors, and treats a whole field or only patches of weeds. A sensing drone carries cameras, some of which record bands of light beyond normal color. Software turns these images into maps of weeds, crop disease or expected yield, which can guide where to spray.",
+        "The aircraft treat and inspect crops from the air without a pilot on board, and spraying only the weed patches can save herbicide. Payload limits tank size, so a large field takes many flights. Rotor airflow, flight height, speed and wind can also carry spray off target."
       ],
       "history": [
         {
           "level": 2,
-          "reached_on": "2012-09",
-          "event": "The EU-funded MUNIN project began on 2012-09-01 under Fraunhofer CML. It formulated a concept for an unmanned merchant ship with onboard autonomous operation and a shore control centre.",
-          "confidence": "medium",
+          "reached_on": "1983-04",
+          "event": "The Agriculture, Forestry and Fishery Aviation Association commissioned Yamaha to develop a remote-control aerial spraying system (RCASS) vehicle, formulating the application of unmanned aircraft spraying crops.",
+          "confidence": "low",
           "source": {
-            "url": "https://cordis.europa.eu/project/id/314286/reporting",
-            "title": "Final Report Summary - MUNIN (Maritime Unmanned Navigation through Intelligence in Networks)"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2014-09",
-          "event": "MUNIN partners from four countries ran the first simulator trials of the unmanned-ship control concepts at the Maritime Simulation Centre Warnemünde. Scenarios covered machinery fault handling and collision detection and avoidance from a shore control centre.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://idw-online.de/en/news604421",
-            "title": "Internationale Forschung in Warnemünde zur Steuerung unbemannter Schiffe"
+            "url": "https://global.yamaha-motor.com/stories/history/stories/0028.html",
+            "title": "Yamaha Motor history: the R-50 unmanned helicopter"
           }
         },
         {
           "level": 4,
-          "reached_on": "2015-08",
-          "event": "MUNIN finished prototypes of an advanced sensor module, an autonomous navigation system, an autonomous engine control system and a shore control centre, and validated them together mainly in simulators.",
+          "reached_on": "1986-06",
+          "event": "Yamaha completed the first prototype of a single-rotor unmanned helicopter for aerial agrichemical spraying (later the R-50), developed for the Japanese agricultural aviation association's remote-control aerial spraying system.",
           "confidence": "medium",
           "source": {
-            "url": "https://cordis.europa.eu/project/id/314286/reporting",
-            "title": "Final Report Summary - MUNIN (Maritime Unmanned Navigation through Intelligence in Networks)"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2018-11-28",
-          "event": "Wärtsilä ran a full automated dock-to-dock trial on the Norled ferry Folgefonn, in front of the Norwegian Maritime Authority, with the ferry sailing between three ports without human intervention.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.wartsila.com/media/news/28-11-2018-wartsila-achieves-notable-advances-in-automated-shipping-with-latest-successful-tests-2332144",
-            "title": "Wärtsilä achieves notable advances in automated shipping with latest successful tests"
+            "url": "https://global.yamaha-motor.com/stories/history/stories/0028.html",
+            "title": "Yamaha Motor history: the R-50 unmanned helicopter"
           }
         },
         {
           "level": 6,
-          "reached_on": "2019-09",
-          "event": "NYK ran its Sherpa System for Real ship on the car carrier Iris Leader (China to Japan, 2019-09-14 to 20). The system detected another vessel, avoided it and returned to route, with crew aboard.",
+          "reached_on": "1987",
+          "event": "At a demonstration flight sponsored by Japan's agricultural aviation association, the Yamaha R-50 unmanned helicopter sprayed crop chemical while carrying a 15 kg payload, meeting its initial objective.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.freightwaves.com/news/nyk-successfully-trials-wholly-autonomous-ocean-going-car-carrier",
-            "title": "NYK successfully trials wholly autonomous ocean-going car carrier"
+            "url": "http://global.yamaha-motor.com/stories/history/stories/0028.html",
+            "title": "Our Stories 28: Development of the R-50 Industrial-Use Unmanned Helicopters"
           }
         },
         {
           "level": 7,
-          "reached_on": "2021-05",
-          "event": "Pola Rise specialists ran the general cargo ship Pola Anfisa in remote-control and autonomous modes for about an hour in the Sea of Azov, then returned control to the ship. It was part of the MARINET a-Navigation trial on commercial vessels.",
+          "reached_on": "2013-04",
+          "event": "Queensland Department of Natural Resources and Mines ran a two-month trial of drone (unmanned helicopter) weed control on two properties, with PBE Services as the appointed operator supplying the commercial pilot.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.comnews.ru/digital-economy/content/214431/2021-05-11/2021-w19/sitronics-kt-prodemonstrirovala-avtonomnoe-sudovozhdenie-realnykh-usloviyakh",
-            "title": "Sitronics KT продемонстрировала автономное судовождение в реальных условиях"
+            "url": "https://www.itnews.com.au/news/queensland-deploys-drones-to-kill-weeds-363484",
+            "title": "Queensland deploys drones to kill weeds"
           }
         },
         {
           "level": 8,
-          "reached_on": "2026-01-26",
-          "event": "The containership Genbu received ClassNK certification for autonomous operation (2026-01-26) and MLIT certification of its crewless navigation system (2026-01-28). It began regular Kobe–Yokohama–Tokyo service on 2026-01-30 with Level 4-equivalent autonomous navigation.",
+          "reached_on": "2013-09",
+          "event": "Yamaha Motor Australia leased RMAX unmanned helicopters to trained, CASA-qualified franchisees for commercial chemical spraying, mainly weeds at hard-to-reach sites. Its sales manager said four units had been in commercial operation for about two years.",
           "confidence": "medium",
           "source": {
-            "url": "https://tnfsa.nippon-foundation.or.jp/news/13268558",
-            "title": "Genbu begins regular service with Level 4-equivalent autonomous navigation"
+            "url": "https://www.suasnews.com/2013/09/unmanned-aircraft-create-show-buzz/",
+            "title": "Unmanned aircraft create show buzz"
           }
         }
       ],
       "forecasts": [
         {
-          "year": 2023,
-          "statement": "Uncrewed, or AI-driven, shipments are emerging as a viable option to move goods and people on the water.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Ocean-Faring Drones",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-411"
-        },
-        {
-          "year": 2024,
-          "statement": "Ocean-faring drones, comprised of both unmanned surface vessels (USVs) or autonomous underwater vehicles (AUVs) are changing the nature of exploits across the seas.",
+          "year": 2014,
+          "statement": "Relatively cheap drones with advanced sensors and imaging capabilities are giving farmers new ways to increase yields and reduce crop damage.",
           "verdict": null,
           "about": {
-            "title": "Ocean-Faring Drones",
-            "relation": "same"
+            "title": "Agricultural Drones",
+            "relation": "narrower"
           },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-426"
-        },
-        {
-          "year": 2025,
-          "statement": "Ocean-faring drones, including unmanned surface vessels (USVs) and autonomous underwater vehicles (AUVs), are transforming maritime industries.",
-          "verdict": null,
-          "about": {
-            "title": "Ocean-Faring Drones",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-416"
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2014-001"
         }
       ]
     },
@@ -5952,6 +5907,8 @@
         "caption": "Weeds are spot-treated and crops are fed one by one, and companies report significant cuts in herbicide use."
       },
       "description": [
+        "A prototype works in real conditions, and commercial use is at an early stage.",
+        "No record yet: Barriers, Dependencies.",
         "Each robot locates itself by satellite positioning and maps its surroundings with cameras and sensors such as lidar. Vision models tell crops from weeds, judge plant health and spot ripe produce. Tools on the robot then spray, feed or pick the individual plant, and several robots can share tasks over a wireless mesh network.",
         "These machines take on repetitive field work where labor is scarce. Instead of treating a whole field alike, they apply herbicide or nutrients only where a plant needs it. Their light weight also presses the soil less than heavy machinery does."
       ],
@@ -6029,6 +5986,140 @@
           "url": "https://www.envisioning.com/hindsight/claims/envisioning-horizons-2014-039"
         }
       ]
+    },
+    "tech:autonomous-underwater-vehicles-51e91202-0221-45b1-8cb5-daa8a736ebf5": {
+      "level": 9,
+      "explainer": "autonomous-underwater-vehicles",
+      "explainer_text": {
+        "headline": "A vehicle with no crew hunts mines underwater with minimal human oversight.",
+        "caption": "Human divers face less risk, and mine clearance becomes more efficient."
+      },
+      "description": [
+        "It is fully proven.",
+        "No record yet: Adoption, Dependencies.",
+        "An autonomous underwater vehicle follows a programmed mission and records data, such as sonar maps of the seabed or water properties, before returning for recovery. Satellite navigation signals do not reach underwater, so it estimates its position from its own motion, aided by inertial, speed and acoustic measurements.",
+        "These vehicles survey the seabed, study water under ice shelves and find mines while keeping divers out of danger. Onboard batteries limit endurance, and slow, delayed acoustic links prevent an operator from steering closely."
+      ],
+      "history": [
+        {
+          "level": 6,
+          "reached_on": "1957",
+          "event": "University of Washington APL built SPURV, the first US Navy AUV, and first ran it at sea on a 1957 cruise to Cobb Seamount from the tug Tatnuck.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/SPURV",
+            "title": "SPURV"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "1999",
+          "event": "Kongsberg Simrad won a contract to sell a HUGIN AUV to the US survey company C&C Technologies. The vehicle was delivered in 2000.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.ffi.no/en/news/the-story-of-hugin--an-autonomous-underwater-vehicle",
+            "title": "The story of HUGIN – an autonomous underwater vehicle"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2010",
+          "event": "Several firms (Kongsberg, HII/Bluefin and others, about ten in total) sell AUVs on the international market, and the market has matured since 2010. Navies use them for mine countermeasures.",
+          "confidence": "low",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Autonomous_underwater_vehicle",
+            "title": "Autonomous underwater vehicle"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2016,
+          "statement": "Autonomous Underwater Vehicles",
+          "verdict": "persisted",
+          "about": {
+            "title": "Autonomous Underwater Vehicles",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2017-105"
+        },
+        {
+          "year": 2019,
+          "statement": "Autonomous Underwater Vehicles",
+          "verdict": "persisted",
+          "about": {
+            "title": "Autonomous Underwater Vehicles",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2019-124"
+        },
+        {
+          "year": 2020,
+          "statement": "Drones aren’t just for air and land—they can operate underwater, too.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Autonomous Underwater Vehicles",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-192"
+        },
+        {
+          "year": 2021,
+          "statement": "Drones aren’t just for air and land.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Autonomous Underwater Vehicles",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-378"
+        },
+        {
+          "year": 2022,
+          "statement": "Drones aren’t just for air and land.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Autonomous Underwater Vehicles",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-373"
+        }
+      ]
+    }
+  },
+  "compare_finding": {
+    "text": "Venice, Barcelona, Kyoto, Machu Picchu and Angkor receive more visitors than in 2023, Petra and Galápagos fewer.",
+    "line": "Visitors",
+    "since": 2023,
+    "share": false,
+    "maps": {
+      "jordan-petra": {
+        "from": 1.155,
+        "to": 0.58255
+      },
+      "italy-venice": {
+        "from": 5.664611,
+        "to": 5.858664999999999
+      },
+      "spain-barcelona": {
+        "from": 15.6,
+        "to": 16
+      },
+      "japan-kyoto": {
+        "from": 50.28,
+        "to": 62.79
+      },
+      "peru-machu-picchu": {
+        "from": 0.956,
+        "to": 1.5423499999999999
+      },
+      "cambodia-angkor": {
+        "from": 0.7980689999999999,
+        "to": 0.955131
+      },
+      "ecuador-galapagos": {
+        "from": 0.32947499999999996,
+        "to": 0.290404
+      }
     }
   }
 }
